@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T21:22:12+00:00",
+ "updated": "2026-12-28T01:35:50+00:00",
  "countries": {
   "ESP": {
    "articles": [
@@ -46,12 +46,6 @@
      "seendate": "20261227T043001Z"
     },
     {
-     "title": "El presidente de la Audiencia Nacional: “Los jueces tenemos que tener una contención al hacer valoraciones políticas”",
-     "url": "https://elpais.com/espana/2026-12-27/el-presidente-de-la-audiencia-nacional-los-jueces-tenemos-que-tener-una-contencion-al-hacer-valoraciones-politicas.html",
-     "domain": "El País",
-     "seendate": "20261227T043001Z"
-    },
-    {
      "title": "Sin escudo social, piel a la intemperie",
      "url": "https://elpais.com/espana/catalunya/2026-12-27/sin-escudo-social-piel-a-la-intemperie.html",
      "domain": "El País",
@@ -72,6 +66,12 @@
     {
      "title": "Puigdemont escoge una nueva guardia pretoriana para reprogramar a Junts",
      "url": "https://elpais.com/espana/catalunya/2026-12-27/puigdemont-escoge-una-nueva-guardia-pretoriana-para-reprogramar-a-junts.html",
+     "domain": "El País",
+     "seendate": "20261227T043001Z"
+    },
+    {
+     "title": "El presidente de la Audiencia Nacional: “Los jueces tenemos que tener una contención al hacer valoraciones políticas”",
+     "url": "https://elpais.com/espana/2026-12-27/el-presidente-de-la-audiencia-nacional-los-jueces-tenemos-que-tener-una-contencion-al-hacer-valoraciones-politicas.html",
      "domain": "El País",
      "seendate": "20261227T043001Z"
     },
@@ -98,17 +98,83 @@
      "url": "https://elpais.com/espana/andalucia/2026-12-26/diario-de-dos-hermanos-republicanos-escondidos-23-anos-en-su-casa-de-jaen-las-telaranas-me-transmiten-tranquilidad.html",
      "domain": "El País",
      "seendate": "20261226T043001Z"
-    },
-    {
-     "title": "La Audiencia Nacional avala las cartas de perdón de los presos de ETA como prueba de reinserción",
-     "url": "https://elpais.com/espana/2026-12-26/la-audiencia-nacional-avala-las-cartas-de-perdon-de-los-presos-de-eta-como-prueba-de-reinsercion.html",
-     "domain": "El País",
-     "seendate": "20261226T043001Z"
     }
    ]
   },
   "MEX": {
    "articles": [
+    {
+     "title": "Sheinbaum refrenda defensa de la autodeterminación de Cuba; México rechaza cualquier intervención militar",
+     "url": "https://www.eluniversal.com.mx/nacion/sheinbaum-refrenda-defensa-de-la-autodeterminacion-de-cuba-mexico-rechaza-cualquier-intervencion-militar/",
+     "domain": "El Universal",
+     "seendate": "20261228T004725Z"
+    },
+    {
+     "title": "Sheinbaum comparte fotografía con su nieto durante pausa por las fiestas decembrinas; este lunes retoma las mañaneras",
+     "url": "https://www.eluniversal.com.mx/nacion/sheinbaum-comparte-fotografia-con-su-nieto-durante-pausa-por-las-fiestas-decembrinas-este-lunes-retoma-las-mananeras/",
+     "domain": "El Universal",
+     "seendate": "20261228T004721Z"
+    },
+    {
+     "title": "AMLO reaparece en redes y envía mensaje a Trump; pide evitar una invasión a Cuba y apostar por el diálogo y la paz",
+     "url": "https://www.eluniversal.com.mx/nacion/amlo-reaparece-en-redes-y-envia-mensaje-a-trump-pide-evitar-una-invasion-a-cuba-y-apostar-por-el-dialogo-y-la-paz/",
+     "domain": "El Universal",
+     "seendate": "20261228T003007Z"
+    },
+    {
+     "title": "PVEM cierra registro sin aspirantes a la gubernatura de San Luis Potosí; órganos nacionales definirán la candidatura",
+     "url": "https://www.eluniversal.com.mx/estados/pvem-cierra-registro-sin-aspirantes-a-la-gubernatura-de-san-luis-potosi-organos-nacionales-definiran-la-candidatura/",
+     "domain": "El Universal",
+     "seendate": "20261228T001619Z"
+    },
+    {
+     "title": "Ronald Johnson destaca programa binacional contra el gusano barrenador; EU aporta casi 84 mdd, asegura",
+     "url": "https://www.eluniversal.com.mx/nacion/ronald-johnson-destaca-programa-binacional-contra-el-gusano-barrenador-eu-aporta-casi-84-mdd-asegura/",
+     "domain": "El Universal",
+     "seendate": "20261227T235855Z"
+    },
+    {
+     "title": "Activistas de Yucatán se manifiestan en respaldo a Cuba y rechazan intervención de EU; piden respetar su autodeterminación",
+     "url": "https://www.eluniversal.com.mx/estados/activistas-de-yucatan-se-manifiestan-en-respaldo-a-cuba-y-rechazan-intervencion-de-eu-piden-respetar-su-autodeterminacion/",
+     "domain": "El Universal",
+     "seendate": "20261227T235608Z"
+    },
+    {
+     "title": "Yucatán recibirá el Año Nuevo con temperaturas de hasta 12 grados; prevén que frío persista hasta enero",
+     "url": "https://www.eluniversal.com.mx/estados/yucatan-recibira-el-ano-nuevo-con-temperaturas-de-hasta-12-grados-preven-que-frio-persista-hasta-enero/",
+     "domain": "El Universal",
+     "seendate": "20261227T234103Z"
+    },
+    {
+     "title": "Vinculan a proceso a tres personas por extorsión a transportista en Tabasco; les imponen prisión preventiva",
+     "url": "https://www.eluniversal.com.mx/nacion/vinculan-a-proceso-a-tres-personas-por-extorsion-a-transportista-en-tabasco-les-imponen-prision-preventiva/",
+     "domain": "El Universal",
+     "seendate": "20261227T232746Z"
+    },
+    {
+     "title": "Aseguran 14.5 kilos de pepino de mar deshidratado en Aduana de Guadalajara; mercancía fue declarada como camarón seco",
+     "url": "https://www.eluniversal.com.mx/nacion/aseguran-145-kilos-de-pepino-de-mar-deshidratado-en-aduana-de-guadalajara-mercancia-fue-declarada-como-camaron-seco/",
+     "domain": "El Universal",
+     "seendate": "20261227T223013Z"
+    },
+    {
+     "title": "Incendio consume material para escenarios en Xochimilco; fuego afecta bodega de mil metros cuadrados",
+     "url": "https://www.eluniversal.com.mx/metropoli/incendio-consume-material-para-escenarios-en-xochimilco-fuego-afecta-bodega-de-mil-metros-cuadrados/",
+     "domain": "El Universal",
+     "seendate": "20261227T221350Z"
+    },
+    {
+     "title": "Personas con discapacidad enfrentan barreras para ejercer sus derechos; México mantiene pendientes a 20 años de la Convención",
+     "url": "https://www.eluniversal.com.mx/nacion/personas-con-discapacidad-enfrentan-barreras-para-ejercer-sus-derechos-mexico-mantiene-pendientes-a-20-anos-de-la-convencion/",
+     "domain": "El Universal",
+     "seendate": "20261227T213631Z"
+    },
+    {
+     "title": "PAN desea un año nuevo lleno de bienestar para los mexicanos; que en 2027 las familias vivan sin miedo: Jorge Romero",
+     "url": "https://www.eluniversal.com.mx/nacion/pan-desea-un-ano-nuevo-lleno-de-bienestar-para-los-mexicanos-que-en-2027-las-familias-vivan-sin-miedo-jorge-romero/",
+     "domain": "El Universal",
+     "seendate": "20261227T213413Z"
+    },
     {
      "title": "Diputados llaman a privilegiar el diálogo ante tensiones en América; rechazan amenazas y acciones militares contra Cuba",
      "url": "https://www.eluniversal.com.mx/nacion/diputados-llaman-a-privilegiar-el-dialogo-ante-tensiones-en-america-rechazan-amenazas-y-acciones-militares-contra-cuba/",
@@ -284,28 +350,10 @@
      "seendate": "20261227T153600Z"
     },
     {
-     "title": "Atacan dos viviendas en Culiacán; balean una casa e incendian otra en distintos fraccionamientos",
-     "url": "https://www.eluniversal.com.mx/estados/atacan-dos-viviendas-en-culiacan-balean-una-casa-e-incendian-otra-en-distintos-fraccionamientos/",
-     "domain": "El Universal",
-     "seendate": "20261227T144555Z"
-    },
-    {
-     "title": "Expone Boligán por segunda ocasión en París",
-     "url": "https://www.eluniversal.com.mx/nacion/expone-boligan-por-segunda-ocasion-en-paris/",
-     "domain": "El Universal",
-     "seendate": "20261227T113742Z"
-    },
-    {
      "title": "K-pop atrae a 1.1 millones de fans a los cines en 2026",
      "url": "https://www.eluniversal.com.mx/metropoli/k-pop-atrae-a-11-millones-de-fans-a-los-cines-en-2026/",
      "domain": "El Universal",
      "seendate": "20261227T093933Z"
-    },
-    {
-     "title": "Acelera Morena designación de aspirantes para 2027",
-     "url": "https://www.eluniversal.com.mx/nacion/acelera-morena-designacion-de-aspirantes-para-2027/",
-     "domain": "El Universal",
-     "seendate": "20261227T091104Z"
     },
     {
      "title": "Semov: listas las tres estaciones faltantes del Trolebús a Chalco",
@@ -314,34 +362,10 @@
      "seendate": "20261227T083413Z"
     },
     {
-     "title": "“Apicultores somos más visibles con ley, pero aún hay trabas”",
-     "url": "https://www.eluniversal.com.mx/metropoli/apicultores-somos-mas-visibles-con-ley-pero-aun-hay-trabas/",
-     "domain": "El Universal",
-     "seendate": "20261227T082816Z"
-    },
-    {
-     "title": "FGR quiere que declaren 200 funcionarios para imputar a Roberto Farías",
-     "url": "https://www.eluniversal.com.mx/nacion/fgr-quiere-que-declaren-200-funcionarios-para-imputar-a-roberto-farias/",
-     "domain": "El Universal",
-     "seendate": "20261227T080120Z"
-    },
-    {
      "title": "Alerta por uso de motos para cometer delitos en el oriente",
      "url": "https://www.eluniversal.com.mx/metropoli/alertan-por-uso-de-moto-para-cometer-delitos-en-el-oriente-del-edomex/",
      "domain": "El Universal",
      "seendate": "20261227T074608Z"
-    },
-    {
-     "title": "Se marchitan los sueños de niños jornaleros; dejan la escuela para trabajar en el campo donde sufren explotación laboral",
-     "url": "https://www.eluniversal.com.mx/estados/se-marchitan-los-suenos-de-ninos-jornaleros-dejan-la-escuela-para-trabajar-en-el-campo-donde-sufren-explotacion-laboral/",
-     "domain": "El Universal",
-     "seendate": "20261227T073054Z"
-    },
-    {
-     "title": "Operan 51 escuelas militarizadas con permisos de la SEP; asisten casi 12 mil estudiantes",
-     "url": "https://www.eluniversal.com.mx/nacion/operan-51-escuelas-militarizadas-con-permisos-de-la-sep-asisten-casi-12-mil-estudiantes/",
-     "domain": "El Universal",
-     "seendate": "20261227T072905Z"
     }
    ]
   },
@@ -756,6 +780,12 @@
   "NIC": {
    "articles": [
     {
+     "title": "Nicaragua y las autopistas del Este | La Nueva Radio YA",
+     "url": "https://nuevaya.com.ni/opinion-ya/nicaragua-y-las-autopistas-del-este/",
+     "domain": "nuevaya.com.ni",
+     "seendate": "20261227T224500Z"
+    },
+    {
      "title": "Pasa a otro plano de vida el escritor esteliano Byron Picado",
      "url": "https://nuevaya.com.ni/sucesos/pasa-a-otro-plano-de-vida-el-escritor-esteliano-byron-picado/",
      "domain": "nuevaya.com.ni",
@@ -789,6 +819,24 @@
   },
   "CRI": {
    "articles": [
+    {
+     "title": "¿Lloverá este lunes 28 de diciembre en Costa Rica? Esto pronostica el IMN para el inicio de semana",
+     "url": "https://www.nacion.com/sucesos/llovera-este-lunes-28-de-diciembre-en-costa-rica/BHQ5NMWHO5EPPILG4Z4WRGHPTU/story/",
+     "domain": "La Nación",
+     "seendate": "20261228T003456Z"
+    },
+    {
+     "title": "Seis accidentes acuáticos dejan cinco muertos durante este fin de semana",
+     "url": "https://www.nacion.com/sucesos/seis-accidentes-acuaticos-dejan-cinco-muertos/3QUZMTNFIVH2JERPVXSKBYP52Y/story/",
+     "domain": "La Nación",
+     "seendate": "20261227T234304Z"
+    },
+    {
+     "title": "Primer premio de consolación de la lotería navideña: ¿a qué hora y dónde ver en vivo el sorteo de este domingo?",
+     "url": "https://www.nacion.com/el-pais/primer-premio-de-consolacion-de-la-loteria/V7C4GFKHTFASJGI53OJDF725MI/story/",
+     "domain": "La Nación",
+     "seendate": "20261227T231204Z"
+    },
     {
      "title": "Un año después de la ‘finalización’ de la ruta 32, aún tiene tramos cerrados, disputas y problemas de inundaciones",
      "url": "https://www.nacion.com/el-pais/un-ano-despues-de-la-finalizacion-de-la-ruta-32/ORJ6COBMVJDJPF6K7DD7XXRN5Y/story/",
@@ -854,36 +902,6 @@
      "url": "https://www.nacion.com/sucesos/adolescente-de-14-anos-fallecio-tras-participar-en/RAMWFZ7AV5EQLLK7UG4NRKZTFM/story/",
      "domain": "La Nación",
      "seendate": "20261226T221302Z"
-    },
-    {
-     "title": "Precios máximos en farmacias: pasos para saber si le están cobrando de más",
-     "url": "https://www.nacion.com/el-pais/precios-maximos-en-farmacias-pasos-para-saber-si/XCCAQSVR5FBUXKLI3XG43RBDBU/story/",
-     "domain": "La Nación",
-     "seendate": "20261226T200601Z"
-    },
-    {
-     "title": "Tope a medicamentos aliviará solo el bolsillo de algunos pacientes, según análisis económico",
-     "url": "https://www.nacion.com/el-pais/tope-a-medicamentos-aliviara-solo-el-bolsillo-de/6QR2HWPGYBCUZP3ILHFHF5P2C4/story/",
-     "domain": "La Nación",
-     "seendate": "20261226T195429Z"
-    },
-    {
-     "title": "Cinco personas caen de un puente colgante a un río en Bajos del Toro, Sarchí",
-     "url": "https://www.nacion.com/sucesos/cinco-personas-caen-de-un-puente-colgante-en-bajos/7XTZJQCJHBGDTPYQC65HKWZNPQ/story/",
-     "domain": "La Nación",
-     "seendate": "20261226T190119Z"
-    },
-    {
-     "title": "Hallan cuerpo de hombre desaparecido tras ser arrastrado por corriente en Playa Negra, Limón",
-     "url": "https://www.nacion.com/sucesos/hallan-cuerpo-de-hombre-desaparecido-tras-ser/LHWQT2NCCBDKDJIYUVJI5D5NNY/story/",
-     "domain": "La Nación",
-     "seendate": "20261226T181026Z"
-    },
-    {
-     "title": "Municipalidad de Carrillo anuncia revisión de polémicas vallas en playa Calzón de Pobre en Guanacaste",
-     "url": "https://www.nacion.com/el-pais/municipalidad-de-carrillo-anuncia-revision-de/IGAYE4CF7NBTTOXAUG25GHI3BY/story/",
-     "domain": "La Nación",
-     "seendate": "20261226T175610Z"
     }
    ]
   },
@@ -1153,10 +1171,28 @@
   "COL": {
    "articles": [
     {
-     "title": "'Hoy esa petición comienza a hacerse realidad': gobernadora Dilian Francisca Toro celebra bombardeo en el Naya",
-     "url": "https://www.eltiempo.com/colombia/medellin/hoy-esa-peticion-comienza-a-hacerse-realidad-gobernadora-dilian-francisca-toro-celebra-bombardeo-en-el-naya-3612132",
+     "title": "Sin desfile oficial, los autos clásicos se tomaron Cali por cuenta propia y salvaron la tradición",
+     "url": "https://www.eltiempo.com/colombia/cali/sin-desfile-oficial-los-autos-clasicos-se-tomaron-cali-por-cuenta-propia-y-salvaron-la-tradicion-3612156",
      "domain": "El Tiempo",
-     "seendate": "20261227T194356Z"
+     "seendate": "20261227T231636Z"
+    },
+    {
+     "title": "Comunidades indígenas del Cauca denuncian que bombardeo a carretera en el río Naya afecta a 10.000 personas",
+     "url": "https://www.eltiempo.com/colombia/otras-ciudades/bombardeo-a-carretera-en-el-rio-naya-afecta-a-10-000-personas-comunidades-indigenas-denuncian-dificultades-de-movilidad-3612150",
+     "domain": "El Tiempo",
+     "seendate": "20261227T225444Z"
+    },
+    {
+     "title": "'Hoy esa petición comienza a hacerse realidad': gobernadora Dilian Francisca Toro celebra bombardeo en el Naya",
+     "url": "https://www.eltiempo.com/colombia/cali/hoy-esa-peticion-comienza-a-hacerse-realidad-gobernadora-dilian-francisca-toro-celebra-bombardeo-en-el-naya-3612132",
+     "domain": "El Tiempo",
+     "seendate": "20261227T223757Z"
+    },
+    {
+     "title": "El Océano Pacífico se ‘traga’ una vereda en Nariño y causa graves estragos en varios municipios de la región",
+     "url": "https://www.eltiempo.com/colombia/otras-ciudades/el-oceano-pacifico-se-traga-una-vereda-en-narino-y-causa-graves-estragos-en-varios-municipios-de-la-region-3612112",
+     "domain": "El Tiempo",
+     "seendate": "20261227T212945Z"
     },
     {
      "title": "El latido de una ciudad que no se rinde: emprendedores golpeados por el sismo en Cali tuvieron una nueva oportunidad en la Feria de la Solidaridad",
@@ -1189,28 +1225,10 @@
      "seendate": "20261227T173000Z"
     },
     {
-     "title": "El Océano Pacífico se ‘traga’ una vereda en Nariño y causa graves estragos en varios municipios de la región",
-     "url": "https://www.eltiempo.com/colombia/otras-ciudades/el-oceano-pacifico-se-traga-una-vereda-en-narino-y-causa-graves-estragos-en-varios-municipios-de-la-region-3612112",
-     "domain": "El Tiempo",
-     "seendate": "20261227T164952Z"
-    },
-    {
      "title": "Tolima registra 45 adultos y 11 menores lesionados con pólvora durante diciembre: en una noche Ibagué presentó 8 quemados en barrios y comunas",
      "url": "https://www.eltiempo.com/colombia/otras-ciudades/tolima-registra-45-adultos-y-11-menores-lesionados-con-polvora-durante-diciembre-en-una-noche-ibague-presento-8-quemados-en-barrios-y-comunas-3612110",
      "domain": "El Tiempo",
      "seendate": "20261227T160208Z"
-    },
-    {
-     "title": "Hallan cadáver de adolescente con un disparo en la cabeza en Palmar de Varela: tres menores asesinadas en cuatro días en el Atlántico",
-     "url": "https://www.eltiempo.com/colombia/barranquilla/hallan-cadaver-de-adolescente-con-un-disparo-en-la-cabeza-en-palmar-de-varela-tres-menores-asesinadas-en-cuatro-dias-en-el-atlantico-3612111",
-     "domain": "El Tiempo",
-     "seendate": "20261227T160100Z"
-    },
-    {
-     "title": "Así operaba el terror de ‘Los Triana’ en Medellín: de exigir cuotas por vivir en una casa a cobrar $15 millones por liberar a un ciudadano",
-     "url": "https://www.eltiempo.com/colombia/medellin/asi-operaba-el-terror-de-los-triana-en-medellin-de-exigir-cuotas-por-vivir-en-una-casa-a-cobrar-15-millones-por-liberar-a-un-ciudadano-3612109",
-     "domain": "El Tiempo",
-     "seendate": "20261227T154909Z"
     }
    ]
   },
@@ -1419,6 +1437,36 @@
   "ECU": {
    "articles": [
     {
+     "title": "Ataque cibernético al Registro Civil deja suspendidos los trámites de cédulas y pasaportes en Ecuador",
+     "url": "https://eluniverso.com/comunidad/ecuador/ataque-cibernetico-al-registro-civil-deja-suspendidos-los-tramites-de-cedulas-y-pasaportes-en-ecuador-nota/",
+     "domain": "El Universo",
+     "seendate": "20261228T005112Z"
+    },
+    {
+     "title": "Vicepresidenta María José Pinto se reúne con organismos internacionales para coordinar atención por lluvias en Esmeraldas",
+     "url": "https://eluniverso.com/politica/ejecutivo/vicepresidenta-maria-jose-pinto-se-reune-con-organismos-internacionales-para-coordinar-atencion-por-lluvias-en-esmeraldas-nota/",
+     "domain": "El Universo",
+     "seendate": "20261227T233223Z"
+    },
+    {
+     "title": "MIT coordina traslado de maquinaria pesada a Esmeraldas para recuperar la conectividad vial ante afectaciones por El Niño",
+     "url": "https://eluniverso.com/politica/ejecutivo/mit-coordina-traslado-de-maquinaria-pesada-a-esmeraldas-para-recuperar-la-conectividad-vial-ante-afectaciones-por-el-nino-nota/",
+     "domain": "El Universo",
+     "seendate": "20261227T232234Z"
+    },
+    {
+     "title": "Guayas y Pichincha concentraron el mayor número de emergencias registradas durante el segundo día del feriado de Navidad",
+     "url": "https://eluniverso.com/comunidad/ecuador/guayas-y-pichincha-concentraron-el-mayor-numero-de-emergencias-registradas-durante-el-segundo-dia-del-feriado-de-navidad-nota/",
+     "domain": "El Universo",
+     "seendate": "20261227T231001Z"
+    },
+    {
+     "title": "Santa Elena registra seis fallecidos y 895 damnificados por las lluvias",
+     "url": "https://eluniverso.com/comunidad/ecuador/santa-elena-registra-seis-fallecidos-895-damnificados-y-once-viviendas-destruidas-por-las-lluvias-nota/",
+     "domain": "El Universo",
+     "seendate": "20261227T213133Z"
+    },
+    {
      "title": "Daniel Noboa entrega tractores a agricultores y ayuda humanitaria a damnificados en Manabí",
      "url": "https://eluniverso.com/comunidad/ecuador/daniel-noboa-entrega-tractores-a-agricultores-y-ayuda-humanitaria-a-damnificados-en-manabi-nota/",
      "domain": "El Universo",
@@ -1563,63 +1611,45 @@
      "seendate": "20261227T111500Z"
     },
     {
-     "title": "Lluvias fuertes se esperan en localidades de tres provincias este domingo, 27 de diciembre",
-     "url": "https://eluniverso.com/comunidad/ecuador/lluvias-fuertes-se-esperan-en-localidades-de-tres-provincias-durante-este-domingo-27-de-diciembre-nota/",
-     "domain": "El Universo",
-     "seendate": "20261227T013000Z"
-    },
-    {
-     "title": "Portal web recepta donaciones de alimentos desde $ 15 para familias damnificadas por el fenómeno de El Niño",
-     "url": "https://eluniverso.com/comunidad/ecuador/portal-web-recepta-donaciones-de-alimentos-desde-15-para-familias-damnificadas-por-el-fenomeno-de-el-nino-nota/",
-     "domain": "El Universo",
-     "seendate": "20261227T012230Z"
-    },
-    {
-     "title": "Ministro Luque anuncia intervenciones urgentes en Esmeraldas tras deslizamientos",
-     "url": "https://eluniverso.com/comunidad/ecuador/ministro-luque-anuncia-intervenciones-urgentes-en-esmeraldas-tras-deslizamientos-nota/",
-     "domain": "El Universo",
-     "seendate": "20261227T002809Z"
-    },
-    {
      "title": "Gobierno habilitará alojamiento temporal para más de 200 familias afectadas por las lluvias en Esmeraldas",
      "url": "https://eluniverso.com/comunidad/ecuador/gobierno-habilitara-alojamiento-temporal-para-mas-de-200-familias-afectadas-por-las-lluvias-en-esmeraldas-nota/",
      "domain": "El Universo",
      "seendate": "20261227T002133Z"
     },
     {
-     "title": "Deslizamientos obligan al cierre de la vía Puente Puyango-Y de Balsones, en Loja",
-     "url": "https://eluniverso.com/comunidad/ecuador/deslizamientos-obligan-al-cierre-de-la-via-puente-puyangoy-de-balsones-en-loja-nota/",
+     "title": "Los viajes internacionales de Daniel Noboa apuntalan la agenda comercial y de seguridad de Ecuador",
+     "url": "https://eluniverso.com/politica/ejecutivo/los-viajes-internacionales-de-daniel-noboa-apuntalan-la-agenda-comercial-y-de-seguridad-de-ecuador-nota/",
      "domain": "El Universo",
-     "seendate": "20261226T235404Z"
-    },
-    {
-     "title": "Lluvias en Guayaquil se extenderían hasta la madrugada de este domingo, 27 de diciembre",
-     "url": "https://eluniverso.com/comunidad/ecuador/lluvias-en-guayaquil-se-extenderian-hasta-la-madrugada-del-domingo-27-de-diciembre-nota/",
-     "domain": "El Universo",
-     "seendate": "20261226T232746Z"
-    },
-    {
-     "title": "Rescatistas hallan a novena víctima sepultada por un aluvión en el barrio Las Orquídeas, en Esmeraldas",
-     "url": "https://eluniverso.com/comunidad/ecuador/rescatistas-hallan-a-novena-victima-sepultada-por-un-aluvion-en-el-barrio-las-orquideas-en-esmeraldas-nota/",
-     "domain": "El Universo",
-     "seendate": "20261226T215332Z"
-    },
-    {
-     "title": "COE provincial de Esmeraldas dispone evacuación obligatoria en zonas de alto y muy alto riesgo",
-     "url": "https://eluniverso.com/comunidad/ecuador/coe-provincial-de-esmeraldas-dispone-evacuacion-obligatoria-en-zonas-de-alto-y-muy-alto-riesgo-nota/",
-     "domain": "El Universo",
-     "seendate": "20261226T205409Z"
-    },
-    {
-     "title": "Daniel Noboa entregó ayuda a damnificados por lluvias en Babahoyo: “Seguiremos pendientes de las familias, hay planes de reubicación de las zonas afectadas”",
-     "url": "https://eluniverso.com/politica/ejecutivo/daniel-noboa-entrega-ayuda-humanitaria-en-babahoyo-a-familias-afectadas-por-el-fenomeno-de-el-nino-nota/",
-     "domain": "El Universo",
-     "seendate": "20261226T195927Z"
+     "seendate": "20261224T130100Z"
     }
    ]
   },
   "PER": {
    "articles": [
+    {
+     "title": "Gobierno oficializa declaratoria de emergencia del Sistema Eléctrico Nacional",
+     "url": "https://elcomercio.pe/economia/peru/gobierno-oficializa-declaratoria-de-emergencia-al-sistema-electrico-nacional-noticia/",
+     "domain": "El Comercio",
+     "seendate": "20261228T011533Z"
+    },
+    {
+     "title": "Ministro del Trabajo aclara que horario de 7 a.m. a 3 p.m. del sector público no será en todo el país sino que será focalizado, ¿qué significa?",
+     "url": "https://elcomercio.pe/economia/peru/ministro-del-trabajo-aclara-que-horario-de-7-am-a-3-pm-del-sector-publico-no-regira-en-todo-el-pais-medida-sera-focalizada-y-temporal-l-ultimas-noticia/",
+     "domain": "El Comercio",
+     "seendate": "20261227T222936Z"
+    },
+    {
+     "title": "Cusco: cientos de toneladas de basura se desplomaron en Haquira, ¿por qué colapsó el único botadero de la ciudad?",
+     "url": "https://elcomercio.pe/peru/cusco/cusco-cientos-de-toneladas-de-basura-se-desploman-en-haquira-por-que-colapso-el-unico-botadero-de-la-ciudad-noticia/",
+     "domain": "El Comercio",
+     "seendate": "20261227T222843Z"
+    },
+    {
+     "title": "Temblor en Perú hoy, domingo 27 de diciembre: Lugar exacto y magnitud según informes del IGP",
+     "url": "https://elcomercio.pe/peru/temblor-en-peru-hoy-sismos-en-vivo-reportes-del-igp-epicentro-y-magnitud-tdpe-noticia/",
+     "domain": "El Comercio",
+     "seendate": "20261227T221018Z"
+    },
     {
      "title": "Osiptel aplicará medidas extraordinarias en 279 distritos ante impacto de El Niño",
      "url": "https://elcomercio.pe/economia/peru/osiptel-aplicara-medidas-extraordinarias-en-279-distritos-ante-impacto-de-el-nino-noticia/",
@@ -1631,41 +1661,41 @@
      "url": "https://elcomercio.pe/economia/peru/aeropuerto-jorge-chavez-subira-sus-tarifas-quienes-seran-los-afectados-noticia/",
      "domain": "El Comercio",
      "seendate": "20261227T203048Z"
-    },
-    {
-     "title": "Cusco: cientos de toneladas de basura se desplomaron en Haquira, ¿por qué colapsó el único botadero de la ciudad?",
-     "url": "https://elcomercio.pe/peru/cusco/cusco-cientos-de-toneladas-de-basura-se-desploman-en-haquira-por-que-colapso-el-unico-botadero-de-la-ciudad-noticia/",
-     "domain": "El Comercio",
-     "seendate": "20261227T192500Z"
-    },
-    {
-     "title": "FFAA evacúan a 248 personas varadas en Arequipa por derrumbes en la Panamericana Sur",
-     "url": "https://elcomercio.pe/peru/arequipa/fuerzas-armadas-evacuan-a-248-personas-varadas-en-arequipa-por-derrumbes-en-la-panamericana-sur-ultimas-noticia/",
-     "domain": "El Comercio",
-     "seendate": "20261227T181841Z"
-    },
-    {
-     "title": "La cadena de hamburguesas Johnny Rockets se despide del Perú",
-     "url": "https://elcomercio.pe/economia/peru/la-cadena-de-hamburguesas-johnny-rockets-se-despide-de-peru-noticia/",
-     "domain": "El Comercio",
-     "seendate": "20261227T172212Z"
-    },
-    {
-     "title": "Temblor en Perú hoy, 27 de diciembre: reportes de sismos vía IGP, epicentro y magnitud",
-     "url": "https://elcomercio.pe/peru/temblor-en-peru-hoy-sismos-en-vivo-reportes-del-igp-epicentro-y-magnitud-tdpe-noticia/",
-     "domain": "El Comercio",
-     "seendate": "20261227T162722Z"
-    },
-    {
-     "title": "Sismos en Perú este sábado 26 de diciembre",
-     "url": "https://elcomercio.pe/peru/ultimo-temblor-hoy-en-peru-reporte-actualizado-del-epicentro-y-magnitud-segun-igp-tdpe-noticia/",
-     "domain": "El Comercio",
-     "seendate": "20261227T012500Z"
     }
    ]
   },
   "BOL": {
    "articles": [
+    {
+     "title": "ponen en duda la Independencia judicial en el país",
+     "url": "https://www.lostiempos.com/actualidad/pais/20261227/ponen-duda-independencia-judicial-pais",
+     "domain": "lostiempos.com",
+     "seendate": "20261227T181500Z"
+    },
+    {
+     "title": "El Ministerio de Trabajo da un giro luego de 90 años con sello obrero",
+     "url": "https://www.lostiempos.com/actualidad/pais/20261227/ministerio-trabajo-da-giro-luego-90-anos-sello-obrero",
+     "domain": "lostiempos.com",
+     "seendate": "20261227T181500Z"
+    },
+    {
+     "title": "Ante aumento de fraudes digitales , el BCB autoriza el bloqueo preventivo de instrumentos de pagos",
+     "url": "https://www.lostiempos.com/actualidad/economia/20261227/aumento-fraudes-digitales-bcb-autoriza-bloqueo-preventivo-instrumentos",
+     "domain": "lostiempos.com",
+     "seendate": "20261227T181500Z"
+    },
+    {
+     "title": "La boliviana Francielly Victoria Ruiz brilla y es campeona mundial de jiu - jitsu a sus 11 años",
+     "url": "https://www.lostiempos.com/deportes/multideportivo/20261227/boliviana-francielly-victoria-ruiz-brilla-es-campeona-mundial-jiu",
+     "domain": "lostiempos.com",
+     "seendate": "20261227T181500Z"
+    },
+    {
+     "title": "Analistas : Hay que profesionalizar la Cancillería – eju . tv",
+     "url": "https://eju.tv/2026/12/analistas-hay-que-profesionalizar-la-cancilleria/",
+     "domain": "eju.tv",
+     "seendate": "20261227T170000Z"
+    },
     {
      "title": "Iglesia alerta sobre la disgregación familiar : matrimonios hasta que el WhatsApp nos separe y padrinos de TikTok",
      "url": "https://www.erbol.com.bo/gente/iglesia-alerta-sobre-la-disgregaci%C3%B3n-familiar-%E2%80%9Cmatrimonios-hasta-que-el-whatsapp-nos-separe%E2%80%9D-y",
@@ -2185,10 +2215,118 @@
   "ARG": {
    "articles": [
     {
+     "title": "Milei dijo que apoyar la liberación de Cuba es una “obligación moral” y viaja a EE.UU. para mostrarse con Trump",
+     "url": "https://www.lanacion.com.ar/politica/convocado-por-trump-milei-analiza-viajar-a-estados-unidos-para-la-cumbre-del-escudo-de-las-americas-nid27122026/",
+     "domain": "La Nación",
+     "seendate": "20261228T012707Z"
+    },
+    {
+     "title": "Diego Santilli dijo que el modelo de Kicillof “es más parecido a Cuba”: “Si esa es la oferta electoral, vamos a ganar”",
+     "url": "https://www.lanacion.com.ar/politica/diego-santilli-dijo-que-el-modelo-de-kicillof-es-mas-parecido-a-cuba-y-advirtio-que-la-provincia-nid27122026/",
+     "domain": "La Nación",
+     "seendate": "20261228T012625Z"
+    },
+    {
+     "title": "Prevén fuertes multas: empiezan este lunes los controles con drones en rutas bonaerenses a la costa",
+     "url": "https://www.lanacion.com.ar/sociedad/preven-fuertes-multas-empiezan-este-lunes-los-controles-con-drones-en-rutas-bonaerenses-a-la-costa-nid27122026/",
+     "domain": "La Nación",
+     "seendate": "20261228T010411Z"
+    },
+    {
+     "title": "Fuertes críticas a Milei por su respaldo a Estados Unidos ante una posible intervención militar en Cuba: “Repugnante mensaje”",
+     "url": "https://www.lanacion.com.ar/politica/fuertes-criticas-a-milei-por-su-respaldo-a-estados-unidos-ante-una-posible-intervencion-militar-en-nid27122026/",
+     "domain": "La Nación",
+     "seendate": "20261228T010308Z"
+    },
+    {
+     "title": "Pasado, deseo y temor en un mismo instante: el momento que Gabriel Rolón considera irrepetible",
+     "url": "https://www.lanacion.com.ar/sociedad/pasado-deseo-y-temor-en-un-mismo-instante-el-momento-que-gabriel-rolon-considera-irrepetible-nid27122026/",
+     "domain": "La Nación",
+     "seendate": "20261228T010000Z"
+    },
+    {
+     "title": "Policías de la Ciudad que estaban de civil dispararon contra un auto en el que iban tres jóvenes",
+     "url": "https://www.lanacion.com.ar/seguridad/policias-de-la-ciudad-que-estaban-de-civil-dispararon-contra-un-auto-en-el-que-iban-tres-jovenes-nid27122026/",
+     "domain": "La Nación",
+     "seendate": "20261228T003630Z"
+    },
+    {
+     "title": "La conmovedora carta de una niña a Lionel Messi por las inundaciones en Corrientes y la respuesta del astro",
+     "url": "https://www.lanacion.com.ar/sociedad/la-conmovedora-carta-de-una-nina-a-lionel-messi-por-las-inundaciones-en-corrientes-y-la-respuesta-nid27122026/",
+     "domain": "La Nación",
+     "seendate": "20261228T001721Z"
+    },
+    {
+     "title": "Mario Alonso Puig vincula la felicidad con la forma de amar: “Cuanto mayor sea tu capacidad de amar, más feliz vas a ser”",
+     "url": "https://www.lanacion.com.ar/sociedad/mario-alonso-puig-vincula-la-felicidad-con-la-forma-de-amar-cuanto-mayor-sea-tu-capacidad-de-amar-nid27122026/",
+     "domain": "La Nación",
+     "seendate": "20261228T000000Z"
+    },
+    {
+     "title": "De la postura en la cama a la higiene del sueño: qué recomiendan los expertos para descansar mejor",
+     "url": "https://www.lanacion.com.ar/sociedad/de-la-postura-en-la-cama-a-la-higiene-del-sueno-que-recomiendan-los-expertos-para-descansar-mejor-nid27122026/",
+     "domain": "La Nación",
+     "seendate": "20261228T000000Z"
+    },
+    {
+     "title": "“Que nadie se quede afuera”: por US$60, una empresa ofrece un maíz a quienes perdieron todo por las fuertes tormentas",
+     "url": "https://www.lanacion.com.ar/economia/campo/que-nadie-se-quede-afuera-por-us60-una-empresa-ofrece-un-maiz-a-quienes-perdieron-todo-por-las-nid27122026/",
+     "domain": "La Nación",
+     "seendate": "20261227T230023Z"
+    },
+    {
+     "title": "Mareos y desmayos: la guía de Jorge Tartaglione para saber cómo actuar y reconocer una señal de alarma",
+     "url": "https://www.lanacion.com.ar/sociedad/mareos-y-desmayos-la-guia-de-jorge-tartaglione-para-saber-como-actuar-y-reconocer-una-senal-de-nid27122026/",
+     "domain": "La Nación",
+     "seendate": "20261227T230000Z"
+    },
+    {
+     "title": "El Parkinson en sus primeras etapas: qué síntoma puede aparecer y cómo se hace notar en la rutina, según un especialista",
+     "url": "https://www.lanacion.com.ar/sociedad/el-parkinson-en-sus-primeras-etapas-que-sintoma-puede-aparecer-y-como-se-hace-notar-en-la-rutina-nid27122026/",
+     "domain": "La Nación",
+     "seendate": "20261227T230000Z"
+    },
+    {
+     "title": "Mahiques despejó los nubarrones judiciales de Milei y busca cerrar el año con 206 magistrados designados",
+     "url": "https://www.lanacion.com.ar/politica/mahiques-despejo-los-nubarrones-judiciales-de-milei-y-busca-cerrar-el-ano-con-206-magistrados-nid27122026/",
+     "domain": "La Nación",
+     "seendate": "20261227T222938Z"
+    },
+    {
+     "title": "Empezaron sin oficinas, con dos camionetas que debían al banco y construyeron una fábrica de US$1,5 millones",
+     "url": "https://www.lanacion.com.ar/economia/campo/empezaron-sin-oficinas-con-dos-camionetas-que-debian-al-banco-y-construyeron-una-fabrica-de-us15-nid26122026/",
+     "domain": "La Nación",
+     "seendate": "20261227T222242Z"
+    },
+    {
+     "title": "Milei respaldó “la liberación del pueblo cubano” en medio de rumores de un ataque de Estados Unidos",
+     "url": "https://www.lanacion.com.ar/politica/milei-respaldo-la-liberacion-del-pueblo-cubano-en-medio-de-rumores-de-un-ataque-de-estados-unidos-nid27122026/",
+     "domain": "La Nación",
+     "seendate": "20261227T222208Z"
+    },
+    {
+     "title": "Se crearon más de 100.000 puestos por la reforma laboral, pero no alcanzó a compensar la caída del empleo privado formal",
+     "url": "https://www.lanacion.com.ar/economia/se-crearon-mas-de-100000-puestos-por-la-reforma-laboral-pero-no-alcanzo-a-compensar-la-caida-del-nid27122026/",
+     "domain": "La Nación",
+     "seendate": "20261227T221836Z"
+    },
+    {
+     "title": "Dónde se vive más y qué comparten los habitantes de cinco regiones del mundo con alta longevidad",
+     "url": "https://www.lanacion.com.ar/sociedad/donde-se-vive-mas-y-que-comparten-los-habitantes-de-cinco-regiones-del-mundo-con-alta-longevidad-nid27122026/",
+     "domain": "La Nación",
+     "seendate": "20261227T220000Z"
+    },
+    {
      "title": "“Puede volver a pasar”: el día que el agua se tiñó de color rosado en Mar del Plata por una invasión de extraños visitantes",
      "url": "https://www.lanacion.com.ar/sociedad/puede-volver-a-pasar-el-dia-que-el-agua-de-tino-de-color-rosado-en-mar-del-plata-por-una-invasion-de-nid27122026/",
      "domain": "La Nación",
-     "seendate": "20261227T205750Z"
+     "seendate": "20261227T215428Z"
+    },
+    {
+     "title": "Detuvieron en Mar del Plata a un motociclista con 319 envoltorios de cocaína y $214.000",
+     "url": "https://www.lanacion.com.ar/seguridad/detuvieron-en-mar-del-plata-a-un-motociclista-con-319-envoltorios-de-cocaina-y-214000-nid27122026/",
+     "domain": "La Nación",
+     "seendate": "20261227T215231Z"
     },
     {
      "title": "Horas antes de Navidad salió a tomar fotos al Parque Nacional Lanín: lo hallaron muerto",
@@ -2261,77 +2399,209 @@
      "url": "https://www.lanacion.com.ar/sociedad/rescataron-a-un-adolescente-de-15-anos-que-fue-atropellado-por-el-tren-san-martin-en-devoto-nid27122026/",
      "domain": "La Nación",
      "seendate": "20261227T171714Z"
-    },
-    {
-     "title": "Mariano Recalde propuso que el subte de la ciudad de Buenos Aires sea gratis",
-     "url": "https://www.lanacion.com.ar/politica/mariano-recalde-propuso-que-el-subte-de-la-ciudad-de-buenos-aires-sea-gratis-nid27122026/",
-     "domain": "La Nación",
-     "seendate": "20261227T170352Z"
-    },
-    {
-     "title": "A partir de los 40 años, qué estudio se utiliza para detectar cambios en las mamas de forma temprana",
-     "url": "https://www.lanacion.com.ar/sociedad/a-partir-de-los-40-anos-que-estudio-se-utiliza-para-detectar-cambios-en-las-mamas-de-forma-temprana-nid27122026/",
-     "domain": "La Nación",
-     "seendate": "20261227T170000Z"
-    },
-    {
-     "title": "Accidente fatal en General Paz: murió un joven tras chocar en la bajada de Libertador",
-     "url": "https://www.lanacion.com.ar/seguridad/accidente-fatal-en-general-paz-murio-un-joven-tras-chocar-en-la-bajada-de-libertador-nid27122026/",
-     "domain": "La Nación",
-     "seendate": "20261227T145523Z"
-    },
-    {
-     "title": "Hay alerta amarilla por tormentas fuertes para este domingo 27 de diciembre: las provincias afectadas",
-     "url": "https://www.lanacion.com.ar/sociedad/hay-alerta-amarilla-por-tormentas-fuertes-para-este-domingo-27-de-diciembre-las-provincias-afectadas-nid27122026/",
-     "domain": "La Nación",
-     "seendate": "20261227T145451Z"
-    },
-    {
-     "title": "Empezaron sin oficinas, con dos camionetas que debían al banco y construyeron una fábrica de US$1,5 millones",
-     "url": "https://www.lanacion.com.ar/economia/campo/empezaron-sin-oficinas-con-dos-camionetas-que-debian-al-banco-y-construyeron-una-fabrica-de-us15-nid26122026/",
-     "domain": "La Nación",
-     "seendate": "20261227T135935Z"
-    },
-    {
-     "title": "“Las puertas sí se abren”: tiene 25 años, no heredó un campo, pero se hizo productor y lidera a 1200 jóvenes",
-     "url": "https://www.lanacion.com.ar/economia/campo/tiene-25-anos-no-heredo-un-campo-pero-se-hizo-productor-y-lidera-a-1200-jovenes-nid26122026/",
-     "domain": "La Nación",
-     "seendate": "20261227T135838Z"
-    },
-    {
-     "title": "Cómo responde el cuerpo a un ataque de pánico y en qué se distingue del estrés crónico",
-     "url": "https://www.lanacion.com.ar/sociedad/como-responde-el-cuerpo-a-un-ataque-de-panico-y-en-que-se-distingue-del-estres-cronico-nid27122026/",
-     "domain": "La Nación",
-     "seendate": "20261227T130000Z"
-    },
-    {
-     "title": "Calendario electoral: cuándo se vota para gobernador en Santa Fe 2027",
-     "url": "https://www.lanacion.com.ar/politica/calendario-electoral-cuando-se-vota-para-gobernador-en-santa-fe-2027-nid08122026/",
-     "domain": "La Nación",
-     "seendate": "20261227T122240Z"
-    },
-    {
-     "title": "Calendario electoral 2027: fecha confirmada para votar presidente en la Argentina",
-     "url": "https://www.lanacion.com.ar/politica/calendario-electoral-2027-fecha-confirmada-para-votar-presidente-en-la-argentina-nid03122026/",
-     "domain": "La Nación",
-     "seendate": "20261227T122238Z"
-    },
-    {
-     "title": "PNC de Anses: cuál es el monto de las Pensiones No Contributivas en enero de 2027",
-     "url": "https://www.lanacion.com.ar/economia/pnc-de-anses-cual-es-el-monto-de-las-pensiones-no-contributivas-en-enero-de-2027-nid22122026/",
-     "domain": "La Nación",
-     "seendate": "20261227T122212Z"
-    },
-    {
-     "title": "A cuánto llega la jubilación mínima en enero de 2027",
-     "url": "https://www.lanacion.com.ar/economia/a-cuanto-llega-la-jubilacion-minima-en-enero-de-2027-nid23122026/",
-     "domain": "La Nación",
-     "seendate": "20261227T122208Z"
     }
    ]
   },
   "URY": {
    "articles": [
+    {
+     "title": "Con Florencia Gamba , guitarrista canaria que acompaña a Jorge Drexler en su extensa gira por el mundo",
+     "url": "https://hoycanelones.com.uy/?p=75778",
+     "domain": "hoycanelones.com.uy",
+     "seendate": "20261227T211500Z"
+    },
+    {
+     "title": "Diverio destacó la baja de la pobreza y criticó el oportunismo de sectores de derecha en el tema Casupá",
+     "url": "https://hoycanelones.com.uy/?p=75782",
+     "domain": "hoycanelones.com.uy",
+     "seendate": "20261227T211500Z"
+    },
+    {
+     "title": "De Wisconsin , Brooklyn y Costa Rica : las historias de tres uruguayos voluntarios que enseñan inglés en escuelas rurales a miles de kilómetros",
+     "url": "https://www.elobservador.com.uy/nacional/de-wisconsin-brooklyn-y-costa-rica-las-historias-tres-uruguayos-voluntarios-que-ensenan-ingles-escuelas-rurales-miles-kilometros-n6066065",
+     "domain": "elobservador.com.uy",
+     "seendate": "20261227T184500Z"
+    },
+    {
+     "title": "Así llegan los dos mejores al cierre",
+     "url": "https://www.diariocambio.com.uy/asi-llegan-los-dos-mejores-al-cierre",
+     "domain": "diariocambio.com.uy",
+     "seendate": "20261227T144500Z"
+    },
+    {
+     "title": "Gobierno de Salto refuerza acciones de emergencia ante la compleja situación climática y avance de las inundaciones",
+     "url": "https://www.diariocambio.com.uy/gobierno-de-salto-refuerza-acciones-de-emergencia-ante-la-compleja-situacion-climatica-y-avance-de",
+     "domain": "diariocambio.com.uy",
+     "seendate": "20261227T144500Z"
+    },
+    {
+     "title": "Dañaron un portón , se llevaron dos motos y una apareció poco después",
+     "url": "https://www.diariocambio.com.uy/danaron-un-porton-se-llevaron-dos-motos-y-una-aparecio-poco-despues",
+     "domain": "diariocambio.com.uy",
+     "seendate": "20261227T144500Z"
+    },
+    {
+     "title": "Conductor de la camioneta que terminó en el río continúa detenido e incomunicado",
+     "url": "https://www.diariocambio.com.uy/conductor-de-la-camioneta-que-termino-en-el-rio-continua-detenido-e-incomunicado",
+     "domain": "diariocambio.com.uy",
+     "seendate": "20261227T144500Z"
+    },
+    {
+     "title": "Frank Pin , profesor del plantel de remo en Club Remeros Salto : Fue una temporada positiva pese a las inundaciones",
+     "url": "https://www.diariocambio.com.uy/frank-pinon-profesor-del-plantel-de-remo-en-club-remeros-salto-fue-una-temporada-positiva-pese-las",
+     "domain": "diariocambio.com.uy",
+     "seendate": "20261227T144500Z"
+    },
+    {
+     "title": "Junta Departamental : 31 cargos cuestan más de 1 , 68 millones de pesos al mes , según informe oficial",
+     "url": "https://www.diariocambio.com.uy/junta-departamental-31-cargos-cuestan-mas-de-168-millones-de-pesos-al-mes-segun-informe-oficial",
+     "domain": "diariocambio.com.uy",
+     "seendate": "20261227T144500Z"
+    },
+    {
+     "title": "Ventas por Navidad fueron altas pero no alcanzaron las registradas en 2025",
+     "url": "https://www.diariocambio.com.uy/ventas-por-navidad-fueron-altas-pero-no-alcanzaron-las-registradas-en-2025",
+     "domain": "diariocambio.com.uy",
+     "seendate": "20261227T144500Z"
+    },
+    {
+     "title": "Informe : Salto : una potencia hortifrutícola que abastece al país",
+     "url": "https://www.diariocambio.com.uy/informe-salto-una-potencia-hortifruticola-que-abastece-al-pais",
+     "domain": "diariocambio.com.uy",
+     "seendate": "20261227T144500Z"
+    },
+    {
+     "title": "Horarios especiales de Intendencia para 31 de diciembre y Año Nuevo",
+     "url": "https://www.diariocambio.com.uy/horarios-especiales-de-intendencia-para-31-de-diciembre-y-ano-nuevo",
+     "domain": "diariocambio.com.uy",
+     "seendate": "20261227T144500Z"
+    },
+    {
+     "title": "El Verano Educativo en Salto se desarrollará en 14 escuelas sedes",
+     "url": "https://www.diariocambio.com.uy/el-verano-educativo-en-salto-se-desarrollara-en-14-escuelas-sedes",
+     "domain": "diariocambio.com.uy",
+     "seendate": "20261227T144500Z"
+    },
+    {
+     "title": "Más de 80 días de internación : la historia de Monserrat Santos , la beba que nació a las 25 semanas de gestación",
+     "url": "https://www.diariocambio.com.uy/mas-de-80-dias-de-internacion-la-historia-de-monserrat-santos-la-beba-que-nacio-las-25-semanas-de",
+     "domain": "diariocambio.com.uy",
+     "seendate": "20261227T144500Z"
+    },
+    {
+     "title": "Se advierte por una mayor actividad de ofidios y reptiles",
+     "url": "https://www.diariocambio.com.uy/se-advierte-por-una-mayor-actividad-de-ofidios-y-reptiles-0",
+     "domain": "diariocambio.com.uy",
+     "seendate": "20261227T144500Z"
+    },
+    {
+     "title": "Unidad Indexada hoy : cuánto cotiza la UI este domingo 27 de diciembre de 2026 en pesos uruguayos",
+     "url": "https://www.elpais.com.uy/negocios/finanzas/unidad-indexada-hoy-cuanto-cotiza-la-ui-este-domingo-27-de-diciembre-de-2026-en-pesos-uruguayos",
+     "domain": "elpais.com.uy",
+     "seendate": "20261227T100000Z"
+    },
+    {
+     "title": "De Rada a Bad Bunny y de Homero a Gran Hermano : los 26 hitos de la cultura en Uruguay y el mundo en 2026",
+     "url": "https://www.elpais.com.uy/tvshow/musica/de-rada-a-bad-bunny-y-de-homero-a-gran-hermano-los-26-hitos-de-la-cultura-en-uruguay-y-el-mundo-en-2026",
+     "domain": "elpais.com.uy",
+     "seendate": "20261227T084500Z"
+    },
+    {
+     "title": "Mi país",
+     "url": "https://www.elpais.com.uy/opinion/columnistas/mi-pais",
+     "domain": "elpais.com.uy",
+     "seendate": "20261227T084500Z"
+    },
+    {
+     "title": "Nardone y Bordaberry",
+     "url": "https://www.elpais.com.uy/opinion/columnistas/nardone-y-bordaberry",
+     "domain": "elpais.com.uy",
+     "seendate": "20261227T084500Z"
+    },
+    {
+     "title": "De la A a la Z : un recorrido por los hechos que definieron el año que se va en Uruguay y el mundo",
+     "url": "https://www.elpais.com.uy/domingo/de-la-a-a-la-z-un-recorrido-por-los-hechos-que-definieron-el-ano-que-se-va-en-uruguay-y-el-mundo",
+     "domain": "elpais.com.uy",
+     "seendate": "20261227T084500Z"
+    },
+    {
+     "title": "Ruben Rada , Clint Eastwood , el Indio Solari y más : las grandes figuras de la cultura que despedimos en el 2026",
+     "url": "https://www.elpais.com.uy/tvshow/musica/ruben-rada-clint-eastwood-el-indio-solari-y-mas-las-grandes-figuras-de-la-cultura-que-despedimos-en-el-2026",
+     "domain": "elpais.com.uy",
+     "seendate": "20261227T084500Z"
+    },
+    {
+     "title": "El gas argentino",
+     "url": "https://www.elpais.com.uy/opinion/columnistas/el-gas-argentino",
+     "domain": "elpais.com.uy",
+     "seendate": "20261227T084500Z"
+    },
+    {
+     "title": "Estrategia para el Mercosur",
+     "url": "https://www.elpais.com.uy/opinion/columnistas/estrategia-para-el-mercosur",
+     "domain": "elpais.com.uy",
+     "seendate": "20261227T084500Z"
+    },
+    {
+     "title": "Consultor Tributario : IRPF , OCDE y zonas francas lo qué está en juego en la competencia fiscal de Uruguay en 2027",
+     "url": "https://www.elpais.com.uy/negocios/noticias/balance-2026-impuesto-minimo-ocde-zonas-francas-uruguay",
+     "domain": "elpais.com.uy",
+     "seendate": "20261227T084500Z"
+    },
+    {
+     "title": "Las mejores fotografías de los acontecimientos más impactantes del año 2026 según el Grupo de Diarios América",
+     "url": "https://www.elpais.com.uy/mundo/las-mejores-fotografias-de-los-acontecimientos-mas-impactantes-del-ano-2026-segun-el-grupo-de-diarios-america",
+     "domain": "elpais.com.uy",
+     "seendate": "20261227T084500Z"
+    },
+    {
+     "title": "Peñarol en el mercado de pases : el nueve que más seduce a Marcelo Méndez y los jugadores que están por cerrar",
+     "url": "https://www.elpais.com.uy/ovacion/futbol/penarol-en-el-mercado-de-pases-el-nueve-que-mas-seduce-a-marcelo-mendez-y-los-jugadores-que-estan-por-cerrar",
+     "domain": "elpais.com.uy",
+     "seendate": "20261227T084500Z"
+    },
+    {
+     "title": "Marcas internacionales , millones de dólares y nuevos negocios : las apuestas que llegan a Uruguay en 2027",
+     "url": "https://www.elpais.com.uy/negocios/noticias/marcas-internacionales-millones-de-dolares-y-nuevos-negocios-las-apuestas-que-llegan-a-uruguay-en-2027",
+     "domain": "elpais.com.uy",
+     "seendate": "20261227T084500Z"
+    },
+    {
+     "title": "Más de 2 . 500 tortas y US$ 54 . 000 donados : el hijo de uruguayos que armó una red solidaria desde Nueva York",
+     "url": "https://www.elpais.com.uy/domingo/mas-de-2-500-tortas-y-us-54-000-donados-el-hijo-de-uruguayos-que-armo-una-red-solidaria-desde-nueva-york",
+     "domain": "elpais.com.uy",
+     "seendate": "20261227T084500Z"
+    },
+    {
+     "title": "El fenómeno de El Niño impacta cada vez más a América Latina en cuanto a muertes , heridos y estragos en la infraestructura",
+     "url": "https://www.elpais.com.uy/mundo/el-fenomeno-de-el-nino-impacta-cada-vez-mas-a-america-latina-en-cuanto-a-muertes-heridos-y-estragos-en-la-infraestructura",
+     "domain": "elpais.com.uy",
+     "seendate": "20261227T084500Z"
+    },
+    {
+     "title": "Rubro ovino cierra el año con buenos precios para lana y carne , pero reducción del stock",
+     "url": "https://www.eltelegrafo.com/2026/12/rubro-ovino-cierra-el-ano-con-buenos-precios-para-lana-y-carne-pero-reduccion-del-stock/",
+     "domain": "eltelegrafo.com",
+     "seendate": "20261227T033000Z"
+    },
+    {
+     "title": "El Remeros , otra vez afectado por la creciente del río Uruguay",
+     "url": "https://www.eltelegrafo.com/2026/12/el-remeros-otra-vez-afectado-por-la-creciente-del-rio-uruguay/",
+     "domain": "eltelegrafo.com",
+     "seendate": "20261227T033000Z"
+    },
+    {
+     "title": "Trigo con rendimiento histórico en la zafra",
+     "url": "https://www.eltelegrafo.com/2026/12/trigo-con-rendimiento-historico-en-la-zafra/",
+     "domain": "eltelegrafo.com",
+     "seendate": "20261227T033000Z"
+    },
+    {
+     "title": "Comenzaron evacuaciones en Paysandú ; río podría llegar a 7 , 60 metros el martes",
+     "url": "https://www.eltelegrafo.com/2026/12/comenzaron-evacuaciones-en-paysandu-rio-podria-llegar-a-760-metros-el-martes/",
+     "domain": "eltelegrafo.com",
+     "seendate": "20261227T033000Z"
+    },
     {
      "title": "Boca rechazó una importante oferta por Miguel Merentiel : el club que lo buscó y la postura del delantero",
      "url": "https://www.elpais.com.uy/ovacion/futbol/boca-rechazo-una-importante-oferta-por-miguel-merentiel-el-club-que-lo-busco-y-la-postura-del-delantero",
@@ -2421,6 +2691,24 @@
   "PRY": {
    "articles": [
     {
+     "title": "Centro de Asunción cambia el sentido de sus calles desde este lunes por el avance del río",
+     "url": "https://www.abc.com.py/nacionales/2026/12/27/centro-de-asuncion-cambia-sus-calles-desde-este-lunes-por-el-avance-del-rio/",
+     "domain": "ABC Color",
+     "seendate": "20261228T003052Z"
+    },
+    {
+     "title": "Alberdi: Argentina abre Formosa a la Armada paraguaya para sacar a la población",
+     "url": "https://www.abc.com.py/nacionales/2026/12/27/alberdi-argentina-abre-formosa-a-la-armada-paraguaya-para-sacar-a-la-poblacion/",
+     "domain": "ABC Color",
+     "seendate": "20261228T001001Z"
+    },
+    {
+     "title": "Cateura: estos son los trabajos que realizan para evitar la filtración de lixiviados",
+     "url": "https://www.abc.com.py/nacionales/2026/12/27/cateura-estos-son-los-trabajos-que-realizan-para-evitar-que-los-lixiviados-lleguen-al-rio-paraguay/",
+     "domain": "ABC Color",
+     "seendate": "20261227T212508Z"
+    },
+    {
      "title": "San Cosme y Damián: pescadores piden asistencia tras tres meses de estar evacuados en albergues",
      "url": "https://www.abc.com.py/nacionales/2026/12/27/san-cosme-y-damian-pescadores-piden-asistencia-tras-tres-meses-de-estar-evacuados-en-albergues/",
      "domain": "ABC Color",
@@ -2461,30 +2749,6 @@
      "url": "https://www.abc.com.py/nacionales/2026/12/27/polemica-en-el-mec-maidana-ubica-en-desarrollo-humano-a-egresado-de-la-universidad-sudamericana/",
      "domain": "ABC Color",
      "seendate": "20261227T172838Z"
-    },
-    {
-     "title": "Satélites, planeadores submarinos y semiconductores: la estrategia china para dividir el orden mundial",
-     "url": "https://www.abc.com.py/nacionales/2026/12/27/satelites-planeadores-submarinos-y-semiconductores-la-estrategia-china-para-dividir-el-orden-mundial/",
-     "domain": "ABC Color",
-     "seendate": "20261227T171412Z"
-    },
-    {
-     "title": "Derrame de combustible en bahía de Asunción: Esto sabe hasta ahora el Mades",
-     "url": "https://www.abc.com.py/nacionales/2026/12/27/derrame-de-combustible-en-bahia-de-asuncion-esto-sabe-hasta-ahora-el-mades/",
-     "domain": "ABC Color",
-     "seendate": "20261227T170831Z"
-    },
-    {
-     "title": "Caso Ueno: libertad ambulatoria para otro directivo del Grupo Vázquez",
-     "url": "https://www.abc.com.py/nacionales/2026/12/27/caso-ueno-libertad-ambulatoria-para-otro-directivo-del-grupo-vazquez/",
-     "domain": "ABC Color",
-     "seendate": "20261227T163548Z"
-    },
-    {
-     "title": "Pronóstico de lluvias: estos son los “puntos críticos” de Asunción que conductores deben evitar",
-     "url": "https://www.abc.com.py/nacionales/2026/12/27/pronostico-de-lluvias-estos-son-los-puntos-criticos-de-asuncion-que-conductores-deben-evitar/",
-     "domain": "ABC Color",
-     "seendate": "20261227T160211Z"
     },
     {
      "title": "Caacupé: obispo lamenta la corrupción y pide solidaridad con las familias damnificadas",
