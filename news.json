@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T22:11:55+00:00",
+ "updated": "2027-01-02T02:55:26+00:00",
  "countries": {
   "ESP": {
    "articles": [
@@ -48,12 +48,6 @@
     {
      "title": "El Supremo absuelve a un capitán al que denunciaron por acoso cinco mujeres soldado",
      "url": "https://elpais.com/espana/2027-01-01/el-supremo-absuelve-a-un-capitan-al-que-denunciaron-por-acoso-cinco-mujeres-soldado.html",
-     "domain": "El País",
-     "seendate": "20270101T043001Z"
-    },
-    {
-     "title": "Interior busca una máquina para automatizar la destrucción de más de 80.000 armas almacenadas",
-     "url": "https://elpais.com/espana/2027-01-01/interior-busca-una-maquina-para-automatizar-la-destruccion-de-mas-de-80000-armas-almacenadas.html",
      "domain": "El País",
      "seendate": "20270101T043001Z"
     },
@@ -1065,9 +1059,33 @@
    "articles": [
     {
      "title": "Diario Co Latino - Informándote con Credibilidad",
-     "url": "https://www.diariocolatino.com/como-cambiar-tu-pais/",
+     "url": "https://www.diariocolatino.com/biblioteca-dr-manuel-gallardo/",
      "domain": "diariocolatino.com",
-     "seendate": "20261230T204500Z"
+     "seendate": "20270102T020000Z"
+    },
+    {
+     "title": "Embajada de China presenta a Zhao Ningning como nueva embajadora en El Salvador",
+     "url": "https://lapagina.com.sv/nacionales/embajada-de-china-presenta-a-zhao-ningning-como-nueva-embajadora-en-el-salvador/",
+     "domain": "lapagina.com.sv",
+     "seendate": "20261231T200000Z"
+    },
+    {
+     "title": "Premian obras inspiradas en la flora nativa y emblemática salvadoreña",
+     "url": "https://www.periodicoequilibrium.com/premian-obras-inspiradas-en-la-flora-nativa-y-emblematica-salvadorena/",
+     "domain": "periodicoequilibrium.com",
+     "seendate": "20261231T064500Z"
+    },
+    {
+     "title": "Ministerio de Vivienda cierra 2026 con más de 50 , 000 familias beneficiadas con créditos habitacionales",
+     "url": "https://lapagina.com.sv/nacionales/ministerio-de-vivienda-cierra-2026-con-mas-de-50000-familias-beneficiadas-con-creditos-habitacionales/",
+     "domain": "lapagina.com.sv",
+     "seendate": "20261231T063000Z"
+    },
+    {
+     "title": "« Mujer de hierro »: la autobiografía de Carolina Folgueiras que busca empoderar a las mujeres salvadoreñas",
+     "url": "https://lapagina.com.sv/general/mujerhierro-la-autobiografia-de-carolina-folgueiras-que-busca-empoderar-a-las-mujeres-salvadorenas/",
+     "domain": "lapagina.com.sv",
+     "seendate": "20261231T063000Z"
     },
     {
      "title": "[ Fotos ] Fallece motociclista en carretera al Puerto de La Libertad",
@@ -1209,6 +1227,12 @@
   },
   "CRI": {
    "articles": [
+    {
+     "title": "Contraloría pide anular tres beneficios de la convención colectiva de la Municipalidad de Desamparados, por considerarlos irrazonables",
+     "url": "https://www.nacion.com/el-pais/contraloria-pide-anular-tres-beneficios-de-la/V354Y76RIFHA3KRCJJDTCYXY4M/story/",
+     "domain": "La Nación",
+     "seendate": "20270101T221109Z"
+    },
     {
      "title": "Fiscalía lleva a juicio a Jonathan Pérez alias ‘Tan’, el hombre que fue detenido junto a Diablo",
      "url": "https://www.nacion.com/sucesos/fiscalia-lleva-a-juicio-a-jonathan-perez-alias-tan/LI6LE537O5AQLLAD2AHZKIHK3Y/story/",
@@ -1614,6 +1638,12 @@
      "seendate": "20261230T092544Z"
     },
     {
+     "title": "Rubio habló con el nieto de Raúl Castro tras el ataque de Estados Unidos a Cuba",
+     "url": "https://www.14ymedio.com/cuba/rubio-hablo-nieto-raul-castro-tras-ataque-ee-uu-cuba_1_1135125.html",
+     "domain": "14ymedio",
+     "seendate": "20261229T222741Z"
+    },
+    {
      "title": "La Habana, el día después: entre metáforas, miedo y esperanza",
      "url": "https://www.14ymedio.com/cuba/habana-dia-despues-metaforas-miedo_1_1135118.html",
      "domain": "14ymedio",
@@ -1675,6 +1705,42 @@
   "COL": {
    "articles": [
     {
+     "title": "El preocupante perfil de los 101 quemados con pólvora en Nariño: casi todos son hombres y 40 estaban ebrios; las medidas de las autoridades",
+     "url": "https://www.eltiempo.com/colombia/cali/el-preocupante-perfil-de-los-101-quemados-con-polvora-en-narino-casi-todos-son-hombres-y-40-estaban-ebrios-las-medidas-de-las-autoridades-3613177",
+     "domain": "El Tiempo",
+     "seendate": "20270102T000351Z"
+    },
+    {
+     "title": "Antioquia sumó 129 quemados por pólvora en la temporada decembrina del 2026: 37 son menores de edad y nueve personas sufrieron amputaciones",
+     "url": "https://www.eltiempo.com/colombia/medellin/antioquia-sumo-129-quemados-por-polvora-en-la-temporada-decembrina-del-2026-37-son-menores-de-edad-y-nueve-personas-sufrieron-amputaciones-3613171",
+     "domain": "El Tiempo",
+     "seendate": "20270101T234342Z"
+    },
+    {
+     "title": "Frustran atentado en Villavicencio, confirma el presidente De La Espriella; falleció presunto responsable de ataque contra la Gobernación del Meta",
+     "url": "https://www.eltiempo.com/colombia/otras-ciudades/frustran-atentado-en-villavicencio-confirma-el-presidente-de-la-espriella-fallecio-presunto-responsable-de-ataque-contra-la-gobernacion-del-meta-3613170",
+     "domain": "El Tiempo",
+     "seendate": "20270101T232634Z"
+    },
+    {
+     "title": "El drama de la madre de soldado muerto un día después de cumplir 21 años: 'Él me decía que allá andaba con cuidado porque había muchas minas'",
+     "url": "https://www.eltiempo.com/colombia/medellin/el-drama-de-la-madre-de-soldado-muerto-un-dia-despues-de-cumplir-21-anos-el-me-decia-que-alla-andaba-con-cuidado-porque-habia-muchas-minas-3613166",
+     "domain": "El Tiempo",
+     "seendate": "20270101T230132Z"
+    },
+    {
+     "title": "El Servicio Geológico Colombiano registró actividad sísmica de 4.2 en la Mesa de los Santos, Santander, este primero de enero",
+     "url": "https://www.eltiempo.com/colombia/otras-ciudades/el-servicio-geologico-colombiano-registro-un-sismo-de-4-2-en-la-mesa-de-los-santos-santander-este-primero-de-enero-3613163",
+     "domain": "El Tiempo",
+     "seendate": "20270101T224421Z"
+    },
+    {
+     "title": "Dos temblores en Colombia sacudieron Santander en menos de 10 minutos este 1.º de enero: reporte del Servicio Geológico",
+     "url": "https://www.eltiempo.com/colombia/santander/dos-temblores-en-colombia-sacudieron-santander-en-menos-de-10-minutos-este-1-de-enero-reporte-del-servicio-geologico-3613165",
+     "domain": "El Tiempo",
+     "seendate": "20270101T222934Z"
+    },
+    {
      "title": "La otra violencia que superó al crimen en Medellín: ¿por qué las vías ya matan más que los homicidios?",
      "url": "https://www.eltiempo.com/colombia/medellin/la-otra-violencia-que-supero-al-crimen-en-medellin-por-que-las-vias-ya-matan-mas-que-los-homicidios-3613160",
      "domain": "El Tiempo",
@@ -1687,52 +1753,16 @@
      "seendate": "20270101T203920Z"
     },
     {
-     "title": "Así quedó el batallón del Ejército en Pamplona tras el atentado: imágenes y videos muestran los daños",
-     "url": "https://www.eltiempo.com/colombia/otras-ciudades/asi-quedo-el-batallon-del-ejercito-en-pamplona-tras-el-atentado-imagenes-y-videos-muestran-los-danos-3613106",
-     "domain": "El Tiempo",
-     "seendate": "20270101T190639Z"
-    },
-    {
      "title": "Medellín registró 180 capturados, 837 intervenciones de control y 5.150 armas blancas incautadas en 2026: 500 llamadas de emergencia en fin de año",
      "url": "https://www.eltiempo.com/colombia/medellin/medellin-registro-180-capturados-837-intervenciones-de-control-y-5-150-armas-blancas-incautadas-en-2026-500-llamadas-de-emergencia-en-fin-de-ano-3613133",
      "domain": "El Tiempo",
      "seendate": "20270101T174142Z"
     },
     {
-     "title": "En medio de pleitos judiciales y disputa por 158.000 millones de pesos en Valle, el Área Metropolitana del Suroccidente asume funciones: así operará",
-     "url": "https://www.eltiempo.com/colombia/cali/en-medio-de-pleitos-judiciales-y-disputa-por-158-000-millones-de-pesos-en-valle-el-area-metropolitana-del-suroccidente-asume-funciones-asi-operara-3613122",
-     "domain": "El Tiempo",
-     "seendate": "20270101T171136Z"
-    },
-    {
      "title": "Luto en el periodismo: adiós a María del Rosario ‘la Nena’ Arrázola, la voz cartagenera que retrató el alma de Colombia",
      "url": "https://www.eltiempo.com/colombia/otras-ciudades/luto-en-el-periodismo-adios-a-maria-del-rosario-la-nena-arrazola-la-voz-cartagenera-que-retrato-el-alma-de-colombia-3613127",
      "domain": "El Tiempo",
      "seendate": "20270101T164441Z"
-    },
-    {
-     "title": "El presidente Abelardo De La Espriella se pronunció tras atentado en Pamplona: '¡El terrorismo no doblegará al Estado colombiano!'",
-     "url": "https://www.eltiempo.com/colombia/otras-ciudades/el-presidente-abelardo-de-la-espriella-se-pronuncio-tras-atentado-en-pamplona-el-terrorismo-no-doblegara-al-estado-colombiano-3613113",
-     "domain": "El Tiempo",
-     "seendate": "20270101T153831Z"
-    },
-    {
-     "title": "Una niña de 10 años y una adulta mayor, las primeras víctimas del terrorismo en Colombia en el 2027 tras ataque del eln en Norte de Santander",
-     "url": "https://www.eltiempo.com/colombia/otras-ciudades/una-nina-de-10-anos-y-una-adulta-mayor-las-primeras-victimas-del-terrorismo-en-colombia-en-el-2027-tras-ataque-del-eln-en-norte-de-santander-3613110",
-     "domain": "El Tiempo",
-     "seendate": "20270101T143922Z"
-    },
-    {
-     "title": "Viajó de paseo y pidió llamar a la Policía: el angustioso mensaje de un joven a su abuela antes de desaparecer en una playa de Buenaventura",
-     "url": "https://www.eltiempo.com/colombia/cali/viajo-de-paseo-y-pidio-llamar-a-la-policia-el-angustioso-mensaje-de-un-joven-a-su-abuela-antes-de-desaparecer-en-una-playa-de-buenaventura-3613105",
-     "domain": "El Tiempo",
-     "seendate": "20270101T132212Z"
-    },
-    {
-     "title": "Atentado con explosivos contra el Batallón de Infantería N.° 13 en Pamplona deja dos muertos y cuatro heridos",
-     "url": "https://www.eltiempo.com/colombia/otras-ciudades/reportan-ataque-contra-el-batallon-de-infanteria-n-13-en-pamplona-habria-una-persona-muerta-y-varios-heridos-3613102",
-     "domain": "El Tiempo",
-     "seendate": "20270101T131227Z"
     }
    ]
   },
@@ -2079,6 +2109,12 @@
   "ECU": {
    "articles": [
     {
+     "title": "Operativos de las Fuerzas Armadas en Guayas, Pichincha y Manabí dejan aprehendidos y decomiso de sustancias y municiones",
+     "url": "https://eluniverso.com/politica/seguridad/operativos-fuerzas-armadas-guayas-pichincha-manabi-dejan-aprehendidos-decomiso-sustancias-municiones-nota/",
+     "domain": "El Universo",
+     "seendate": "20270101T231402Z"
+    },
+    {
      "title": "Los diablos se toman las calles de Píllaro para dar la bienvenida al 2027 entre música y tradición",
      "url": "https://eluniverso.com/comunidad/ecuador/turistas-y-visitantes-nota/",
      "domain": "El Universo",
@@ -2203,16 +2239,34 @@
   "PER": {
    "articles": [
     {
-     "title": "Último TEMBLOR en Perú hoy, 1 de enero: reporte del IGP, epicentro y magnitud vía IGP",
-     "url": "https://elcomercio.pe/peru/ultimo-temblor-en-peru-hoy-reporte-del-igp-epicentro-y-magnitud-via-igp-tdpe-noticia/",
+     "title": "Inflación en Lima se situó en 7,46% al cierre del año, la más alta desde mayo del 2023: papa, pescados y transportes presionaron",
+     "url": "https://elcomercio.pe/economia/peru/inflacion-cerro-el-2026-con-un-crecimiento-de-746-en-lima-metropolitana-noticia/",
      "domain": "El Comercio",
-     "seendate": "20270101T192906Z"
+     "seendate": "20270102T023000Z"
     },
     {
-     "title": "Tráfico en Perú HOY: revisa el estado de las carreteras y vías bloqueadas este 1 de enero",
-     "url": "https://elcomercio.pe/peru/trafico-en-lima-por-ano-nuevo-2027-en-vivo-hoy-rutas-congestion-vehicular-y-reporte-en-tiempo-real-de-la-panamericana-sur-norte-carretera-central-y-evitamiento-sutran-lbposting-noticia/",
+     "title": "San Martín: bote deslizador naufraga en el río Huayabamba y deja tres muertos",
+     "url": "https://elcomercio.pe/peru/san-martin/san-martin-bote-deslizador-naufraga-en-el-rio-huayabamba-y-deja-tres-muertos-ultimas-noticia/",
      "domain": "El Comercio",
-     "seendate": "20270101T183113Z"
+     "seendate": "20270102T002915Z"
+    },
+    {
+     "title": "Áncash: Huaicos cayeron sobre el distrito de Pariacoto tras lluvias intensas",
+     "url": "https://elcomercio.pe/peru/ancash/ancash-huaicos-cayeron-sobre-el-distrito-de-pariacoto-tras-lluvias-intensas-fen-huaraz-ultimas-noticia/",
+     "domain": "El Comercio",
+     "seendate": "20270101T232701Z"
+    },
+    {
+     "title": "Lluvias en Perú EN VIVO: últimas noticias sobre el Fenómeno El Niño en Lima y otras regiones",
+     "url": "https://elcomercio.pe/peru/lluvias-en-vivo-peru-fenomeno-el-nino-causa-huaicos-e-inundaciones-en-el-norte-del-pais-y-lima-enero-2027-pronostico-senamhi-tumbes-y-piura-lbposting-noticia/",
+     "domain": "El Comercio",
+     "seendate": "20270101T231229Z"
+    },
+    {
+     "title": "El Niño y el sistema eléctrico: ¿por qué bajará el voltaje de la electricidad y cómo impactará en los electrodomésticos?",
+     "url": "https://elcomercio.pe/economia/peru/el-nino-y-el-sistema-electrico-por-que-bajara-el-voltaje-de-la-electricidad-en-el-peru-y-que-pasara-con-los-electrodomesticos-fen-noticia/",
+     "domain": "El Comercio",
+     "seendate": "20270101T222351Z"
     },
     {
      "title": "Exportaciones de mariscos caen 6,6%: la pota pierde valor pese a que sus envíos crecen 43,8%",
@@ -2221,22 +2275,10 @@
      "seendate": "20270101T171223Z"
     },
     {
-     "title": "El Niño y el sistema eléctrico: ¿por qué bajará el voltaje de la electricidad y cómo impactará en los electrodomésticos?",
-     "url": "https://elcomercio.pe/economia/peru/el-nino-y-el-sistema-electrico-por-que-bajara-el-voltaje-de-la-electricidad-en-el-peru-y-que-pasara-con-los-electrodomesticos-fen-noticia/",
-     "domain": "El Comercio",
-     "seendate": "20270101T165848Z"
-    },
-    {
      "title": "BCR pone en circulación monedas de plata de la XIV serie Iberoamericana",
      "url": "https://elcomercio.pe/economia/peru/bcr-pone-en-circulacion-monedas-de-plata-de-la-xiv-serie-iberoamericana-l-ultimas-noticia/",
      "domain": "El Comercio",
      "seendate": "20270101T164906Z"
-    },
-    {
-     "title": "Inflación en Lima se ubicó en 7,46% al cierre del 2026, la variación más alta desde mayo de 2023",
-     "url": "https://elcomercio.pe/economia/peru/inflacion-cerro-el-2026-con-un-crecimiento-de-746-en-lima-metropolitana-noticia/",
-     "domain": "El Comercio",
-     "seendate": "20270101T161139Z"
     },
     {
      "title": "Perú eleva en 50% su cuota en el FMI: ¿a cuánto asciende ahora y qué implica para el país?",
@@ -2505,362 +2547,440 @@
   "CHL": {
    "articles": [
     {
+     "title": "Alexis Sánchez ; Así fue la aventura europea tras 20 años fuera de Chile",
+     "url": "https://www.prensafutbol.cl/alexis-sanchez-en-europa-los-198-goles/",
+     "domain": "prensafutbol.cl",
+     "seendate": "20270102T020000Z"
+    },
+    {
+     "title": "Primer recién nacido de 2027 en Chile : nace Elías en el Hospital San Pablo de Coquimbo",
+     "url": "https://www.24horas.cl/regiones/zona-norte/coquimbo/primer-bebe-de-2027-nace-en-coquimbo-y-autoridades-entregan-ajuar-estatal",
+     "domain": "24horas.cl",
+     "seendate": "20270102T004500Z"
+    },
+    {
+     "title": "La U ilusiona con Alexis Sánchez : Es ahora o nunca",
+     "url": "https://redgol.cl/udechile/hugo-droguett-y-el-posible-arribo-de-alexis-sanchez-a-la-u-no-creo-que-exista-otro-momento",
+     "domain": "redgol.cl",
+     "seendate": "20270102T001500Z"
+    },
+    {
+     "title": "Una mala para Everton : Nicolás Montiel cerca de partir al extranjero",
+     "url": "https://redgol.cl/chile/una-mala-para-everton-avisan-que-desde-el-extranjero-vienen-por-una-de-sus-figuras",
+     "domain": "redgol.cl",
+     "seendate": "20270102T001500Z"
+    },
+    {
+     "title": "Católica anuncia principio de acuerdo por Pablo Ruiz",
+     "url": "https://redgol.cl/ucatolica/pablo-ruiz-cuarto-refuerzo-universidad-catolica-2027-fichajes",
+     "domain": "redgol.cl",
+     "seendate": "20270102T001500Z"
+    },
+    {
+     "title": "Brereton y Vigouroux vivieron cara y sello en primer día del 2027",
+     "url": "https://redgol.cl/internacional/ben-brereton-lawrence-vigouroux-resultados-championship-1-enero-2027-swansea-sheffield",
+     "domain": "redgol.cl",
+     "seendate": "20270102T001500Z"
+    },
+    {
+     "title": "Mujer habría dado muerte a su pareja tras ser atacada con un arma cortante",
+     "url": "https://www.diarioeldia.cl/articulo/mujer-habria-dado-muerte-a-su-pareja-tras-ser-atacada-con-un-arma-cortante-ch-dbab231f02e65136",
+     "domain": "diarioeldia.cl",
+     "seendate": "20270101T230000Z"
+    },
+    {
+     "title": "Las alternativas que tiene Chile ante los nuevos aranceles de Trump al cobre",
+     "url": "https://www.df.cl/senal-df/factor-economico/las-alternativas-que-tiene-chile-ante-los-nuevos-aranceles-de-trump-al",
+     "domain": "df.cl",
+     "seendate": "20270101T230000Z"
+    },
+    {
+     "title": "Santaferia encendió la fiesta de Año Nuevo ante más de 30 mil personas en Peñuelas",
+     "url": "https://www.diarioeldia.cl/articulo/santaferia-encendio-la-fiesta-de-ano-nuevo-ante-mas-de-30-mil-personas-en-penuelas-ch-fa3f69680ab980a7",
+     "domain": "diarioeldia.cl",
+     "seendate": "20270101T230000Z"
+    },
+    {
+     "title": "Elías , el pequeño coquimbano que se convirtió en el primer bebé nacido en Chile en 2027",
+     "url": "https://www.diarioeldia.cl/articulo/en-coquimbo-elias-es-el-primer-recien-nacido-de-todo-chile-este-2027-ch-dc02f4d8e1c41a2f",
+     "domain": "diarioeldia.cl",
+     "seendate": "20270101T230000Z"
+    },
+    {
+     "title": "Zampedri supera a Cristiano Ronaldo en Top 10 de goleadores",
+     "url": "https://www.todofutbol.cl/estadisticas/zampedri-supera-a-cristiano-ronaldo-goleadores-mundiales/",
+     "domain": "todofutbol.cl",
+     "seendate": "20270101T224500Z"
+    },
+    {
+     "title": "Jeannette Jara apunta al bencinazo de Kast por alza del desempleo : Generó una agudización tremenda",
+     "url": "https://www.latercera.com/politica/noticia/jeannette-jara-apunta-al-bencinazo-de-kast-por-alza-del-desempleo-genero-una-agudizacion-tremenda/",
+     "domain": "latercera.com",
+     "seendate": "20270101T221500Z"
+    },
+    {
+     "title": "Alexis en la U : No llega para sentarse , va a querer ganar algo",
+     "url": "https://redgol.cl/udechile/campeon-con-la-u-celebra-la-llegada-de-alexis-sanchez-no-llega-para-sentarse-va-a-querer-ganar-algo",
+     "domain": "redgol.cl",
+     "seendate": "20270101T210000Z"
+    },
+    {
+     "title": "Colo Colo : adidas lanzará reedición de camiseta de 1991",
+     "url": "https://redgol.cl/colocolo/adidas-reedicion-camiseta-colo-colo-1991-copa-libertadores-lanzamiento-2027-detalles",
+     "domain": "redgol.cl",
+     "seendate": "20270101T210000Z"
+    },
+    {
+     "title": "Cortado en Colo Colo : Everton amarra el fichaje de Matías Fernández",
+     "url": "https://redgol.cl/chile/cortado-en-colo-colo-everton-va-por-el-fichaje-de-matias-fernandez-cordero-mercado",
+     "domain": "redgol.cl",
+     "seendate": "20270101T210000Z"
+    },
+    {
+     "title": "¿ El fichaje tapado ? El nuevo guiño de Leonardo Gil a Colo Colo",
+     "url": "https://redgol.cl/colocolo/el-fichaje-tapado-el-nuevo-guino-de-leonardo-gil-a-colo-colo",
+     "domain": "redgol.cl",
+     "seendate": "20270101T210000Z"
+    },
+    {
+     "title": "Camilo Moya es nuevo refuerzo de Ñublense para 2027",
+     "url": "https://redgol.cl/chile/todo-acordado-camilo-moya-es-nuevo-refuerzo-para-nublense",
+     "domain": "redgol.cl",
+     "seendate": "20270101T210000Z"
+    },
+    {
+     "title": "Luego de robar en local comercial de San Fernando fue detenido por Carabineros",
+     "url": "https://www.elrancaguino.cl/2027/01/01/luego-de-robar-en-local-comercial-de-san-fernando-fue-detenido-por-carabineros/",
+     "domain": "elrancaguino.cl",
+     "seendate": "20270101T201500Z"
+    },
+    {
+     "title": "Momentos Creativos invitó a descubrir el mundo de las letras con taller de escritura en Rancagua",
+     "url": "https://www.elrancaguino.cl/2027/01/01/momentos-creativos-invito-a-descubrir-el-mundo-de-las-letras-con-taller-de-escritura-en-rancagua/",
+     "domain": "elrancaguino.cl",
+     "seendate": "20270101T200000Z"
+    },
+    {
+     "title": "¡ Bienvenido 2027 ! Mateo se convirtió en el primer nacimiento del año en Magallanes",
+     "url": "https://www.elpinguino.com/cronica/bienvenido-2027-mateo-se-convirtio-en-el-primer-nacimiento-del-ano-en-magallanes/",
+     "domain": "elpinguino.com",
+     "seendate": "20270101T190000Z"
+    },
+    {
+     "title": "Cómo usar la IA para ahorrar en Navidad y vacaciones de verano",
+     "url": "https://www.elmostrador.cl/datos-utiles/2027/01/01/como-usar-la-ia-para-ahorrar-en-navidad-y-vacaciones-cinco-consejos-para-ordenar-el-presupuesto/",
+     "domain": "elmostrador.cl",
+     "seendate": "20270101T190000Z"
+    },
+    {
+     "title": "Banda magallánica Inestables regresa a la Fiesta Nacional del Lago 2027 en El Calafate",
+     "url": "https://www.elpinguino.com/cultura/banda-magallanica-inestables-regresa-a-la-fiesta-nacional-del-lago-2027-en-el-calafate/",
+     "domain": "elpinguino.com",
+     "seendate": "20270101T190000Z"
+    },
+    {
+     "title": "Los nuevos antecedentes que cuestionan la tesis inicial del caso de la manifestante herida en marcha contra Anglo American",
+     "url": "https://www.latercera.com/nacional/noticia/los-nuevos-antecedentes-que-cuestionan-la-tesis-inicial-del-caso-de-la-manifestante-herida-en-marcha-contra-anglo-american/",
+     "domain": "latercera.com",
+     "seendate": "20270101T184500Z"
+    },
+    {
+     "title": "Año Nuevo con calor extremo y más de 90 playas con fragata portuguesa",
+     "url": "https://www.radioagricultura.cl/noticias/nacional/ano-nuevo-con-calor-extremo-y-mas-de-90-playas-con-fragata-portuguesa_20270101/",
+     "domain": "radioagricultura.cl",
+     "seendate": "20270101T184500Z"
+    },
+    {
+     "title": "Universidad de Chile alcanza acuerdo con Alexis Sánchez",
+     "url": "https://www.radioagricultura.cl/deportes/u-de-chile/universidad-de-chile-alcanza-acuerdo-con-alexis-sanchez_20270101/",
+     "domain": "radioagricultura.cl",
+     "seendate": "20270101T184500Z"
+    },
+    {
+     "title": "Everton ficha a Steffan Pino para la temporada 2027",
+     "url": "https://www.todofutbol.cl/copa-libertadores/everton-ficha-steffan-pino/",
+     "domain": "todofutbol.cl",
+     "seendate": "20270101T183000Z"
+    },
+    {
+     "title": "Mas adelanta posibles negociaciones con EEUU por arancel de 15 % al cobre refinado y hace un llamado a la calma",
+     "url": "https://www.latercera.com/pulso/noticia/mas-adelanta-posibles-negociaciones-con-estados-unidos-por-arancel-de-15-al-cobre-refinado-y-hace-llamado-a-la-calma/",
+     "domain": "latercera.com",
+     "seendate": "20270101T181500Z"
+    },
+    {
+     "title": "Tras discusión en contexto de VIF : detienen a mujer acusada de matar a su pareja en La Serena | Nacional",
+     "url": "https://www.biobiochile.cl/noticias/nacional/region-de-coquimbo/2027/01/01/tras-discusion-en-contexto-de-vif-detienen-a-mujer-acusada-de-matar-a-su-pareja-en-la-serena.shtml",
+     "domain": "biobiochile.cl",
+     "seendate": "20270101T174500Z"
+    },
+    {
+     "title": "Investigan homicidio de joven de 19 años ocurrido durante la madrugada de Año Nuevo en Puerto Montt | Nacional",
+     "url": "https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2027/01/01/investigan-homicidio-de-joven-de-19-anos-ocurrido-durante-la-madrugada-de-ano-nuevo-en-puerto-montt.shtml",
+     "domain": "biobiochile.cl",
+     "seendate": "20270101T174500Z"
+    },
+    {
+     "title": "PDI Atacama recupera vehículo sustraído y detiene a un hombre por el delito de receptación",
+     "url": "https://www.chanarcillo.cl/pdi-atacama-recupera-vehiculo-sustraido-y-detiene-a-un-hombre-por-el-delito-de-receptacion/",
+     "domain": "chanarcillo.cl",
+     "seendate": "20270101T173000Z"
+    },
+    {
+     "title": "Carrera de Gastronomía de Santo Tomás Copiapó : Recomendaciones para sorprender en las celebraciones de Año Nuevo 2027",
+     "url": "https://www.chanarcillo.cl/carrera-de-gastronomia-de-santo-tomas-copiapo-recomendaciones-para-sorprender-en-las-celebraciones-de-ano-nuevo-2027/",
+     "domain": "chanarcillo.cl",
+     "seendate": "20270101T173000Z"
+    },
+    {
+     "title": "Concepción amarra a ex figura de Limache : Luis Guerra será refuerzo",
+     "url": "https://redgol.cl/chile/concepcion-amarra-a-ex-figura-de-limache-luis-guerra-sera-refuerzo-fichaje-mercado",
+     "domain": "redgol.cl",
+     "seendate": "20270101T171500Z"
+    },
+    {
+     "title": "Adiós OHiggins : Cobreloa anuncia a Bryan Rabello como tercer refuerzo",
+     "url": "https://redgol.cl/chile/adios-ohiggins-cobreloa-anuncia-a-bryan-rabello-como-tercer-refuerzo-fichaje",
+     "domain": "redgol.cl",
+     "seendate": "20270101T171500Z"
+    },
+    {
+     "title": "Fichajes : ¿ Quién ganará más , Alexis en la U o Vidal en Colo Colo ?",
+     "url": "https://redgol.cl/mercado-de-fichajes/mientras-arturo-vidal-baja-su-sueldo-en-colo-colo-este-es-el-impresionante-salario-de-alexis-sanchez-en-la-u",
+     "domain": "redgol.cl",
+     "seendate": "20270101T171500Z"
+    },
+    {
+     "title": "Aranceles al cobre refinado : tiro de gracia a la Política Exterior de Kast",
+     "url": "https://www.elmostrador.cl/noticias/opinion/columnas/2027/01/01/aranceles-al-cobre-refinado-tiro-de-gracia-a-la-politica-exterior-de-kast/",
+     "domain": "elmostrador.cl",
+     "seendate": "20270101T164500Z"
+    },
+    {
+     "title": "Montreal anunció que Alexis Sánchez dejó de ser su jugador",
+     "url": "https://www.prensafutbol.cl/alexis-sanchez-montreal-oficializo-salida/",
+     "domain": "prensafutbol.cl",
+     "seendate": "20270101T163000Z"
+    },
+    {
+     "title": "DT de Palace : Darío Osorio es emocionante , tiene potencial",
+     "url": "https://www.prensafutbol.cl/dt-de-crystal-palace-elogios-a-dario-osorio/",
+     "domain": "prensafutbol.cl",
+     "seendate": "20270101T163000Z"
+    },
+    {
+     "title": "El nuevo 10 azul : Alexis Sánchez es nuevo jugador de la U",
+     "url": "https://www.prensafutbol.cl/alexis-sanchez-listo-en-u-de-chile-2027/",
+     "domain": "prensafutbol.cl",
+     "seendate": "20270101T163000Z"
+    },
+    {
+     "title": "Año nuevo 2027 : Así pasaron las fiestas íconos del fútbol",
+     "url": "https://www.prensafutbol.cl/asi-pasaron-el-ano-nuevo-distintos-cracks/",
+     "domain": "prensafutbol.cl",
+     "seendate": "20270101T163000Z"
+    },
+    {
+     "title": "Andrea Bocelli es demandado : contrato liberaba a los dueños de responsabilidad",
+     "url": "https://www.t13.cl/noticia/espectaculos/andrea-bocelli-demandado-por-huesped-sufrio-robo-contrato-demandante-asegura-no-1-1-2027",
+     "domain": "t13.cl",
+     "seendate": "20270101T160000Z"
+    },
+    {
+     "title": "Eclipses , superlunas y lluvias de estrellas en 2027 : Las fechas clave y qué se podrá ver desde Chile",
+     "url": "https://www.cnnchile.com/tendencias/eclipses-superlunas-y-lluvias-de-estrellas-en-2027-las-fechas-clave-y-que-se-podra-ver-desde-chile/",
+     "domain": "cnnchile.com",
+     "seendate": "20270101T154500Z"
+    },
+    {
+     "title": "Comenzar el 2027 con esperanza , fraternidad y compromiso por Chile",
+     "url": "https://www.elrancaguino.cl/2027/01/01/comenzar-el-2027-con-esperanza-fraternidad-y-compromiso-por-chile/",
+     "domain": "elrancaguino.cl",
+     "seendate": "20270101T154500Z"
+    },
+    {
+     "title": "Alexis Sánchez se acerca a la U : Reportan acuerdo total y Adidas incluye su nombre con la camiseta 10",
+     "url": "https://www.cnnchile.com/deportes/alexis-sanchez-se-acerca-a-la-u-reportan-acuerdo-total-y-adidas-incluye-su-nombre-con-la-camiseta-10/",
+     "domain": "cnnchile.com",
+     "seendate": "20270101T154500Z"
+    },
+    {
+     "title": "Guía del ocio : panoramas escogidos para el fin de semana del 2 y 3 de enero",
+     "url": "https://www.latercera.com/finde/noticia/guia-del-ocio-panoramas-escogidos-para-el-fin-de-semana-del-2-y-3-de-enero/",
+     "domain": "latercera.com",
+     "seendate": "20270101T153000Z"
+    },
+    {
+     "title": "La UC pone sus ojos en Benjamín Kuscevic tras la salida definitiva de Daniel González",
+     "url": "https://www.latercera.com/el-deportivo/noticia/la-uc-pone-sus-ojos-en-benjamin-kuscevic-tras-la-salida-definitiva-de-daniel-gonzalez/",
+     "domain": "latercera.com",
+     "seendate": "20270101T141500Z"
+    },
+    {
+     "title": "Genera un daño muy grande : la postura de Colo Colo , la U y la UC ante la ley que prohíbe las apuestas en línea",
+     "url": "https://www.latercera.com/el-deportivo/noticia/genera-un-dano-muy-grande-la-postura-de-colo-colo-la-u-y-la-uc-ante-la-ley-que-prohibe-las-apuestas-en-linea/",
+     "domain": "latercera.com",
+     "seendate": "20270101T141500Z"
+    },
+    {
+     "title": "Ya habla de plazos : en España reaccionan al cambio de discurso de Manuel Pellegrini ante la oferta de la Roja",
+     "url": "https://www.latercera.com/el-deportivo/noticia/ya-habla-de-plazos-en-espana-reaccionan-al-cambio-de-discurso-de-manuel-pellegrini-ante-la-oferta-de-la-roja/",
+     "domain": "latercera.com",
+     "seendate": "20270101T141500Z"
+    },
+    {
+     "title": "Fernando Díaz , ex ayudante del Ingeniero : Conociendo a Pellegrini , va a crear las condiciones que necesita para trabajar",
+     "url": "https://www.latercera.com/el-deportivo/noticia/fernando-diaz-ex-ayudante-del-ingeniero-conociendo-a-pellegrini-va-a-crear-las-condiciones-que-necesita-para-trabajar/",
+     "domain": "latercera.com",
+     "seendate": "20270101T141500Z"
+    },
+    {
+     "title": "No tuvo miedo de pasar la página : Norteamérica reacciona a la sorpresiva salida de Alexis Sánchez del Montreal",
+     "url": "https://www.latercera.com/el-deportivo/noticia/norteamerica-reacciona-a-la-salida-de-sanchez-la-breve-etapa-de-alexis-en-montreal-ha-llegado-a-su-fin/",
+     "domain": "latercera.com",
+     "seendate": "20270101T141500Z"
+    },
+    {
+     "title": "¡ Inicia el 2027 ! Chile tendrá uno de sus años con más fines de semana largos",
+     "url": "https://www.diarioelcentro.cl/2027/01/01/inicia-el-2027-chile-tendra-uno-de-sus-anos-con-mas-fines-de-semana-largos/",
+     "domain": "diarioelcentro.cl",
+     "seendate": "20270101T140000Z"
+    },
+    {
+     "title": "No solo las ranitas : 205 especies están en peligro crítico de extinción en Chile | Nacional",
+     "url": "https://www.biobiochile.cl/noticias/nacional/chile/2027/01/01/no-solo-las-ranitas-205-especies-estan-en-peligro-critico-de-extincion-en-chile.shtml",
+     "domain": "biobiochile.cl",
+     "seendate": "20270101T130000Z"
+    },
+    {
+     "title": "CHILE ANUNCIA GESTIONES DIPLOMÁTICAS ANTE NUEVOS ARANCELES DE ESTADOS UNIDOS AL COBRE",
+     "url": "https://www.radiopolar.com/chile-anuncia-gestiones-diplomaticas-aranceles-unidos-cobre",
+     "domain": "radiopolar.com",
+     "seendate": "20270101T120000Z"
+    },
+    {
+     "title": "Verdad , comunidad y soberanía desde Magallanes",
+     "url": "https://laprensaaustral.cl/2027/01/01/verdad-comunidad-y-soberania-desde-magallanes/",
+     "domain": "laprensaaustral.cl",
+     "seendate": "20270101T113000Z"
+    },
+    {
+     "title": "La bicicleta de Orionx : actas revelan que cripto chilena siguió captando clientes pese a descalabro | bbcl _ investiga",
+     "url": "https://www.biobiochile.cl/especial/bbcl-investiga/noticias/articulos/2027/01/01/la-bicicleta-de-orionx-actas-revelan-que-cripto-chilena-siguio-captando-clientes-pese-a-descalabro.shtml",
+     "domain": "biobiochile.cl",
+     "seendate": "20270101T101500Z"
+    },
+    {
+     "title": "El secreto acuerdo de confidencialidad entre Palantir y Codelco",
+     "url": "https://www.elmostrador.cl/noticias/opinion/columnas/2027/01/01/las-huellas-de-peter-thiel-en-chile-el-acuerdo-secreto-entre-palantir-y-codelco/",
+     "domain": "elmostrador.cl",
+     "seendate": "20270101T094500Z"
+    },
+    {
+     "title": "Aseguran que Alexis Sánchez será nuevo refuerzo de La U tras llegar a un acuerdo total con el club",
+     "url": "https://www.diarioelcentro.cl/2027/01/01/aseguran-que-alexis-sanchez-sera-nuevo-refuerzo-de-la-u-tras-llegar-a-un-acuerdo-total-con-el-club/",
+     "domain": "diarioelcentro.cl",
+     "seendate": "20270101T091500Z"
+    },
+    {
+     "title": "Las izquierdas y Cuba",
+     "url": "https://www.elclarin.cl/2027/01/01/cuba-y-la-izquierda-entre-el-medio-el-extremo-y-la-cosa-ninguna/",
+     "domain": "elclarin.cl",
+     "seendate": "20270101T071500Z"
+    },
+    {
+     "title": "El fuerte deterioro de la economía durante el 2026 y la caída de las expectativas para el 2027",
+     "url": "https://www.elclarin.cl/2027/01/01/chile-entra-en-2027-entre-el-desgaste-del-gobierno-y-la-incertidumbre-social/",
+     "domain": "elclarin.cl",
+     "seendate": "20270101T071500Z"
+    },
+    {
+     "title": "Ferrero : productores denuncian abuso de posición dominante",
+     "url": "https://www.elclarin.cl/2027/01/01/el-poder-de-ferrero-en-el-campo-chileno-productores-denuncian-abuso-de-posicion-dominante/",
+     "domain": "elclarin.cl",
+     "seendate": "20270101T071500Z"
+    },
+    {
      "title": "Lo que creen quienes no creen en los políticos",
      "url": "https://www.elmostrador.cl/noticias/opinion/columnas/2027/01/01/lo-que-creen-quienes-no-creen-en-los-politicos/",
      "domain": "elmostrador.cl",
      "seendate": "20270101T053000Z"
-    },
-    {
-     "title": "Aseguran que Alexis Sánchez es nuevo refuerzo de La U tras alcanzar total acuerdo con el club | Fútbol",
-     "url": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2027/01/01/aseguran-que-alexis-sanchez-es-nuevo-refuerzo-de-la-u-tras-alcanzar-total-acuerdo-con-el-club.shtml",
-     "domain": "biobiochile.cl",
-     "seendate": "20270101T053000Z"
-    },
-    {
-     "title": "Cuando gobernar es no decidir | El Mostrador",
-     "url": "https://www.elmostrador.cl/noticias/opinion/columnas/2027/01/01/cuando-gobernar-es-no-decidir/",
-     "domain": "elmostrador.cl",
-     "seendate": "20270101T053000Z"
-    },
-    {
-     "title": "Vacaciones de verano 2027 : 10 destinos económicos para recorrer Chile",
-     "url": "https://www.elmostrador.cl/revista-jengibre/viajes/2027/01/01/vacaciones-de-verano-2027-10-destinos-economicos-para-recorrer-chile/",
-     "domain": "elmostrador.cl",
-     "seendate": "20270101T053000Z"
-    },
-    {
-     "title": "El país que Kast quiere cambiar | El Mostrador",
-     "url": "https://www.elmostrador.cl/noticias/opinion/columnas/2027/01/01/el-pais-que-kast-quiere-cambiar/",
-     "domain": "elmostrador.cl",
-     "seendate": "20270101T053000Z"
-    },
-    {
-     "title": "La contaminación no puede ser centralista",
-     "url": "https://www.elmostrador.cl/noticias/opinion/columnas/2027/01/01/la-contaminacion-no-puede-ser-centralista/",
-     "domain": "elmostrador.cl",
-     "seendate": "20270101T053000Z"
-    },
-    {
-     "title": "Kast destaca avances en seguridad y fija el crecimiento y el empleo como prioridades para 2027",
-     "url": "https://www.latercera.com/politica/noticia/kast-destaca-avances-en-seguridad-y-fija-el-crecimiento-y-el-empleo-como-prioridades-para-2027/",
-     "domain": "latercera.com",
-     "seendate": "20270101T043000Z"
-    },
-    {
-     "title": "Kast en mensaje de fin de año refuerza llamado al sector privado a contratar en 2027 para enfrentar desempleo",
-     "url": "https://www.df.cl/economia-y-politica/actualidad/kast-en-mensaje-de-fin-de-ano-refuerza-llamado-al-sector-privado-a",
-     "domain": "df.cl",
-     "seendate": "20270101T034500Z"
-    },
-    {
-     "title": "[ Video ] Kast : 2026 fue el año de la seguridad , 2027 lo será del crecimiento y el empleo",
-     "url": "https://www.cooperativa.cl/noticias/pais/presidente-kast/kast-2026-fue-el-ano-de-la-seguridad-2027-lo-sera-del-crecimiento-y/2026-12-31/210956.html",
-     "domain": "cooperativa.cl",
-     "seendate": "20270101T010000Z"
-    },
-    {
-     "title": "De Valdivia a ESPN : periodista UACh fue reconocido por Círculo de Periodistas Deportivos de Chile",
-     "url": "https://www.diariofutrono.cl/noticia/deportes/2026/12/de-valdivia-a-espn-periodista-uach-fue-reconocido-por-circulo-de-periodistas-deportivos-de-chile",
-     "domain": "diariofutrono.cl",
-     "seendate": "20270101T010000Z"
-    },
-    {
-     "title": "Cuatro clubes de Los Ríos disputarán la Tercera B 2027",
-     "url": "https://www.diariofutrono.cl/noticia/deportes/2026/12/cuatro-clubes-de-los-rios-disputaran-la-tercera-b-2027",
-     "domain": "diariofutrono.cl",
-     "seendate": "20270101T010000Z"
-    },
-    {
-     "title": "El nuevo concurso de belleza al que apunta Emilia Dides",
-     "url": "https://www.biobiochile.cl/noticias/dopamina/2026/12/31/se-puede-ser-madre-y-tener-mas-de-25-el-nuevo-concurso-de-belleza-al-que-apunta-emilia-dides.shtml",
-     "domain": "biobiochile.cl",
-     "seendate": "20270101T001500Z"
-    },
-    {
-     "title": "El resumen del año , bajo el prisma de El Tipógrafo",
-     "url": "https://eltipografo.cl/2026/12/el-resumen-del-ano-bajo-el-prisma-de-el-tipografo",
-     "domain": "eltipografo.cl",
-     "seendate": "20270101T000000Z"
-    },
-    {
-     "title": "Los Juegos del Hambre : Amanecer en la cosecha vuelve a los cines este 31 de diciembre : ¿ Dónde verla ?",
-     "url": "https://www.radioagricultura.cl/entretencion/los-juegos-del-hambre-amanecer-en-la-cosecha-vuelve-a-los-cines-este-31-de-diciembre-donde-verla_20261231/",
-     "domain": "radioagricultura.cl",
-     "seendate": "20270101T000000Z"
-    },
-    {
-     "title": "Arancel al cobre refinado : Experto advierte riesgos para futuras inversiones en Chile pese al alza del metal",
-     "url": "https://www.radioagricultura.cl/noticias/nacional/arancel-al-cobre-refinado-experto-advierte-riesgos-para-futuras-inversiones-en-chile-pese-al-alza-del-metal_20261231/",
-     "domain": "radioagricultura.cl",
-     "seendate": "20270101T000000Z"
-    },
-    {
-     "title": "Sonami advierte que arancel al cobre refinado podría afectar al conjunto de la industria minera nacional",
-     "url": "https://www.radioagricultura.cl/noticias/nacional/sonami-advierte-que-arancel-al-cobre-refinado-podria-afectar-al-conjunto-de-la-industria-minera-nacional_20261231/",
-     "domain": "radioagricultura.cl",
-     "seendate": "20270101T000000Z"
-    },
-    {
-     "title": "Teatro San Martín de Rancagua celebrará 102 años con una nueva edición del festival de metal Sexta Legión",
-     "url": "https://eltipografo.cl/2026/12/teatro-san-martin-de-rancagua-celebrara-102-anos-con-una-nueva-edicion-del-festival-de-metal-sexta-legion",
-     "domain": "eltipografo.cl",
-     "seendate": "20270101T000000Z"
-    },
-    {
-     "title": "Feriados 2027 en Chile : revisa el calendario completo y cuáles serán los días irrenunciables",
-     "url": "https://www.radioagricultura.cl/noticias/dato-practico/feriados-2027-en-chile-revisa-el-calendario-completo-y-cuales-seran-los-dias-irrenunciables_20261231/",
-     "domain": "radioagricultura.cl",
-     "seendate": "20270101T000000Z"
-    },
-    {
-     "title": "Juan Ignacio Díaz deja la UC y ficha por Platense",
-     "url": "https://www.todofutbol.cl/copa-libertadores/juan-ignacio-diaz-deja-la-uc-y-ficha-por-platense/",
-     "domain": "todofutbol.cl",
-     "seendate": "20261231T233000Z"
-    },
-    {
-     "title": "Fixture de Universidad de Chile para la Liga de Primera 2027",
-     "url": "https://www.todofutbol.cl/primera-division/fixture-universidad-de-chile-liga-de-primera-2027/",
-     "domain": "todofutbol.cl",
-     "seendate": "20261231T233000Z"
-    },
-    {
-     "title": "Pablo Aránguiz estaría cerca de fichar en Audax Italiano",
-     "url": "https://www.todofutbol.cl/destacados/pablo-aranguiz-audax-italiano-union-espanola/",
-     "domain": "todofutbol.cl",
-     "seendate": "20261231T233000Z"
-    },
-    {
-     "title": "Deportivo Pumanque no participará en la Tercera B 2027",
-     "url": "https://www.elrancaguino.cl/2026/12/31/deportivo-pumanque-no-participara-en-la-tercera-b-2027/",
-     "domain": "elrancaguino.cl",
-     "seendate": "20261231T233000Z"
-    },
-    {
-     "title": "Adolescente de 15 es años detenido por venta de fuegos artificiales en Coquimbo",
-     "url": "https://www.diarioeldia.cl/articulo/adolescente-de-15-es-anos-detenido-por-venta-de-fuegos-artificiales-en-coquimbo-ch-2aa48bf9c6c3f2b6",
-     "domain": "diarioeldia.cl",
-     "seendate": "20261231T230000Z"
-    },
-    {
-     "title": "Crisis del Mapocho : ¿ qué alimentos podemos comer hoy ?",
-     "url": "https://www.elmostrador.cl/efecto-placebo/2026/12/31/crisis-del-mapocho-que-alimentos-podemos-comer-hoy/",
-     "domain": "elmostrador.cl",
-     "seendate": "20261231T230000Z"
-    },
-    {
-     "title": "Arancel de Trump al cobre desata críticas transversales y abre debate sobre relación con EEUU",
-     "url": "https://www.elmostrador.cl/mercados/2026/12/31/arancel-de-trump-al-cobre-desata-criticas-transversales-y-abre-debate-sobre-relacion-con-eeuu/",
-     "domain": "elmostrador.cl",
-     "seendate": "20261231T230000Z"
-    },
-    {
-     "title": "Hasta Marcela Cubillos le paró el carro : avalancha de reacciones por nuevos y polémicos dichos del Embajador de Chile en EEUU",
-     "url": "https://www.lacuarta.com/chile/noticia/hasta-marcela-cubillos-le-paro-el-carro-avalancha-de-reacciones-por-nuevos-y-polemicos-dichos-del-embajador-de-chile-en-eeuu/",
-     "domain": "lacuarta.com",
-     "seendate": "20261231T223000Z"
-    },
-    {
-     "title": "Soy hijo de la educación pública : el cumbiero Jordan sorprendió a profes de Curacaví con un show terrible joya en su junta de fin de año",
-     "url": "https://www.lacuarta.com/espectaculos/noticia/soy-hijo-de-la-educacion-publica-el-cumbiero-jordan-sorprendio-a-profes-de-curacavi-con-un-show-terrible-joya-en-su-junta-de-fin-de-ano/",
-     "domain": "lacuarta.com",
-     "seendate": "20261231T223000Z"
-    },
-    {
-     "title": "Se metió con Quiroz y lo censuraron : Irónico chascarro en el matinal de CHV tras chiste sin filtro sobre ministro",
-     "url": "https://www.lacuarta.com/espectaculos/noticia/se-metio-con-quiroz-y-lo-censuraron-ironico-chascarro-en-el-matinal-de-chv-tras-chiste-sin-filtro-sobre-ministro/",
-     "domain": "lacuarta.com",
-     "seendate": "20261231T223000Z"
-    },
-    {
-     "title": "Marcio Toloza , el último rockstar ranchero : ¿ Por qué andamos detrás del capitalismo ? El remedio está en la tierra",
-     "url": "https://www.lacuarta.com/musica/noticia/marcio-toloza-el-ultimo-rockstar-ranchero-por-que-andamos-detras-del-capitalismo-el-remedio-esta-en-la-tierra/",
-     "domain": "lacuarta.com",
-     "seendate": "20261231T223000Z"
-    },
-    {
-     "title": "Seremi de Salud e INTA detectan altas concentraciones de manganeso en aguas de riego en Curacaví",
-     "url": "https://www.eldinamo.cl/pais/2026/12/31/seremi-de-salud-e-inta-detectan-altas-concentraciones-de-manganeso-en-aguas-de-riego-en-curacavi/",
-     "domain": "eldinamo.cl",
-     "seendate": "20261231T213000Z"
-    },
-    {
-     "title": "AmCham expresa desacuerdo por arancel al cobre : Pueden afectar la inversión , el empleo y el crecimiento",
-     "url": "https://www.eldinamo.cl/economia/negocios-economia/2026/12/31/amcham-expresa-desacuerdo-por-arancel-al-cobre-pueden-afectar-la-inversion-el-empleo-y-el-crecimiento/",
-     "domain": "eldinamo.cl",
-     "seendate": "20261231T213000Z"
-    },
-    {
-     "title": "El nuevo desafío para el cobre chileno : por qué preocupan los aranceles anunciados por Trump",
-     "url": "https://www.24horas.cl/actualidad/economia/el-nuevo-desafio-para-el-cobre-chileno-por-que-preocupan-los-aranceles-trump",
-     "domain": "24horas.cl",
-     "seendate": "20261231T201500Z"
-    },
-    {
-     "title": "Quiebra de solar española Enerside llega a Chile : pide frenar a plataforma de crowdfunding que busca rematar su parque en La Araucanía",
-     "url": "https://www.df.cl/senal-df/datos-de-sobremesa/quiebra-de-solar-espanola-enerside-llega-a-chile-pide-frenar-a-plataforma",
-     "domain": "df.cl",
-     "seendate": "20261231T201500Z"
-    },
-    {
-     "title": "Especial 2027 | Cortez y Thornel : la hora de la verdad para las grandes reformas financieras",
-     "url": "https://www.df.cl/senal-df/senales-financieras/especial-2027-cortez-y-thornel-la-hora-de-la-verdad-para-las-grandes",
-     "domain": "df.cl",
-     "seendate": "20261231T201500Z"
-    },
-    {
-     "title": "Cancillería busca salir del papelón diplomático con Washington por declaración sobre Cuba",
-     "url": "https://www.elmostrador.cl/noticias/pais/2026/12/31/cancilleria-busca-salir-del-papelon-diplomatico-con-washington-por-declaracion-sobre-cuba/",
-     "domain": "elmostrador.cl",
-     "seendate": "20261231T201500Z"
-    },
-    {
-     "title": "De Silicon Valley a Sanhattan : los líderes empresariales que tendrán un año decisivo en 2027",
-     "url": "https://www.df.cl/senal-df/senales-financieras/de-silicon-valley-a-sanhattan-los-lideres-empresariales-que-tendran-un-ano",
-     "domain": "df.cl",
-     "seendate": "20261231T201500Z"
-    },
-    {
-     "title": "Cuatro datos clave para invertir en la semana",
-     "url": "https://www.df.cl/senal-df/cuatro-datos-clave-para-invertir-en-la-semana-22",
-     "domain": "df.cl",
-     "seendate": "20261231T201500Z"
-    },
-    {
-     "title": "Especial | Economía local : Quiroz y el equipo ministerial que tendrá la misión de sacar a Chile de la recesión en 2027",
-     "url": "https://www.df.cl/senal-df/senales-financieras/economia-local",
-     "domain": "df.cl",
-     "seendate": "20261231T201500Z"
-    },
-    {
-     "title": "AmCham rechaza arancel de EE . UU . al cobre refinado : Medidas como esta afectan la inversión y el empleo",
-     "url": "https://www.radioagricultura.cl/noticias/nacional/amcham-rechaza-arancel-de-ee-uu-al-cobre-refinado-medidas-como-esta-afectan-la-inversion-y-el-empleo_20261231/",
-     "domain": "radioagricultura.cl",
-     "seendate": "20261231T201500Z"
-    },
-    {
-     "title": "El millonario deal que negocia The Fresh Market , la cadena de Cencosud en EEUU",
-     "url": "https://www.df.cl/df-mas/coffee-break/la-licencia-de-alcohol-que-complica-un-deal-de-the-fresh-market-por-us-25",
-     "domain": "df.cl",
-     "seendate": "20261231T201500Z"
-    },
-    {
-     "title": "¿ Qué estará abierto este 1 de enero de 2027 ? Revisa los restaurantes , locales y panoramas disponibles",
-     "url": "https://www.radioagricultura.cl/noticias/dato-practico/que-estara-abierto-1-enero-2027-restaurantes-locales-panoramas_20261231/",
-     "domain": "radioagricultura.cl",
-     "seendate": "20261231T201500Z"
-    },
-    {
-     "title": "¿ Subirá o bajará el Imacec ? Cifras de sectores abren el debate sobre el desempeño de la economía chilena en noviembre",
-     "url": "https://www.df.cl/economia-y-politica/macro/subira-o-bajara-el-imacec-cifras-de-sectores-abren-el-debate-sobre-el",
-     "domain": "df.cl",
-     "seendate": "20261231T201500Z"
-    },
-    {
-     "title": "Jorge Rodríguez : Este gobierno ha decidido que su camino para la convergencia fiscal es más por gasto y no por ingresos",
-     "url": "https://www.df.cl/senal-df/factor-economico/jorge-rodriguez-este-gobierno-ha-decidido-que-su-camino-para-la",
-     "domain": "df.cl",
-     "seendate": "20261231T201500Z"
-    },
-    {
-     "title": "Mapocho : INTA detecta 12 , 6 veces el límite de manganeso en agua de riego y pide cautela con lechugas",
-     "url": "https://www.elmostrador.cl/noticias/pais/2026/12/31/mapocho-inta-detecta-126-veces-el-limite-de-manganeso-en-agua-de-riego-y-pide-cautela-con-lechugas/",
-     "domain": "elmostrador.cl",
-     "seendate": "20261231T201500Z"
-    },
-    {
-     "title": "Mas respalda investigación a altos ejecutivos de Anglo American : Sería clave que todos los niveles respondan también",
-     "url": "https://www.radioagricultura.cl/noticias/nacional/mas-respalda-investigacion-a-altos-ejecutivos-de-anglo-american-seria-clave-que-todos-los-niveles-respondan-tambien_20261231/",
-     "domain": "radioagricultura.cl",
-     "seendate": "20261231T201500Z"
-    },
-    {
-     "title": "¿ Puede el alza del cobre compensar el golpe del arancel de Donald Trump a los cátodos chilenos ?",
-     "url": "https://www.latercera.com/pulso/noticia/puede-el-alza-del-cobre-compensar-el-golpe-del-arancel-de-donald-trump-a-los-catodos-chilenos/",
-     "domain": "latercera.com",
-     "seendate": "20261231T200000Z"
-    },
-    {
-     "title": "Los grandes hitos del Team ParaChile en 2026",
-     "url": "https://www.latercera.com/el-deportivo/noticia/los-grandes-hitos-del-team-parachile-en-2026/",
-     "domain": "latercera.com",
-     "seendate": "20261231T200000Z"
-    },
-    {
-     "title": "Kast designa a exdiputado Miguel Mellado como embajador en Portugal y nombra nuevos representantes en Haití y Turquía",
-     "url": "https://www.latercera.com/politica/noticia/kast-designa-a-exdiputado-miguel-mellado-como-embajador-en-portugal-y-nombra-nuevos-representantes-en-haiti-y-turquia/",
-     "domain": "latercera.com",
-     "seendate": "20261231T200000Z"
-    },
-    {
-     "title": "Entre homicidios , emergencias climáticas y crisis de servicios esenciales : Así cierra Osorno el 2026 | Nacional",
-     "url": "https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2026/12/31/entre-homicidios-emergencias-climaticas-y-crisis-de-servicios-esenciales-asi-cierra-osorno-el-2026.shtml",
-     "domain": "biobiochile.cl",
-     "seendate": "20261231T194500Z"
-    },
-    {
-     "title": "Kast designa a exdiputado Miguel Mellado como embajador en Portugal",
-     "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/31/kast-designa-a-tres-nuevos-embajadores-exdiputado-miguel-mellado-representara-a-chile-en-portugal.shtml",
-     "domain": "biobiochile.cl",
-     "seendate": "20261231T194500Z"
-    },
-    {
-     "title": "El día en que Alexis confirmó que iba a terminar su carrera en la U",
-     "url": "https://redgol.cl/udechile/el-dia-en-que-alexis-sanchez-confirmo-que-iba-a-terminar-su-carrera-en-la-u-uno-hace-cosas-por-la-familia",
-     "domain": "redgol.cl",
-     "seendate": "20261231T193000Z"
-    },
-    {
-     "title": "Las 15 mejores fotos del fútbol chileno del 2026",
-     "url": "https://redgol.cl/chile/gago-arturo-vidal-y-zampedri-las-15-mejores-fotos-del-futbol-chileno-en-el-2026",
-     "domain": "redgol.cl",
-     "seendate": "20261231T193000Z"
-    },
-    {
-     "title": "En Inglaterra es noticia la salida de Sánchez para firmar en la U",
-     "url": "https://redgol.cl/udechile/pesimo-rendimiento-en-inglaterra-hablan-de-la-rescision-de-alexis-sanchez-para-llegar-a-la-u",
-     "domain": "redgol.cl",
-     "seendate": "20261231T193000Z"
-    },
-    {
-     "title": "Crystal Palace confirma sus planes con Darío Osorio : Creo que eso sucederá ...",
-     "url": "https://redgol.cl/internacional/crystal-palace-confirma-sus-planes-con-dario-osorio-dt-anticipa-la-compra-definitiva-del-chileno",
-     "domain": "redgol.cl",
-     "seendate": "20261231T193000Z"
-    },
-    {
-     "title": "Fútbol Chileno : Todos los campeones del 2026",
-     "url": "https://redgol.cl/chile/todos-los-campeones-futbol-chileno-2026-masculino-femenino-futsal-lista-completa",
-     "domain": "redgol.cl",
-     "seendate": "20261231T193000Z"
-    },
-    {
-     "title": "Alexis Sánchez habría rescindido su contrato con el CF Montreal y tendría todo listo para llegar a la U",
-     "url": "https://www.diarioelcentro.cl/2026/12/31/alexis-sanchez-habria-rescindido-su-contrato-con-el-cf-montreal-y-tendria-todo-listo-para-llegar-a-la-u/",
-     "domain": "diarioelcentro.cl",
-     "seendate": "20261231T193000Z"
     }
    ]
   },
   "ARG": {
    "articles": [
     {
-     "title": "En un intento de robo mataron a un oficial de la Policía de la Ciudad delante de su novia en La Matanza",
-     "url": "https://www.lanacion.com.ar/seguridad/en-un-intento-de-robo-mataron-a-un-oficial-de-la-policia-de-la-ciudad-delante-de-su-novia-en-la-nid01012027/",
+     "title": "“Enorme potencial”: una cadena de alimentos de Vietnam empezó a comprar mozzarella de una pyme argentina",
+     "url": "https://www.lanacion.com.ar/economia/campo/enorme-potencial-una-cadena-de-alimentos-de-vietnam-empezo-a-comprar-mozzarella-de-una-pyme-nid01012027/",
      "domain": "La Nación",
-     "seendate": "20270101T215845Z"
+     "seendate": "20270102T024259Z"
+    },
+    {
+     "title": "De la abogacía a buscar agua: el hombre que sigue las señales de una cinta de acero",
+     "url": "https://www.lanacion.com.ar/economia/campo/de-la-abogacia-a-buscar-agua-el-hombre-que-sigue-las-senales-de-una-cinta-de-acero-nid01012027/",
+     "domain": "La Nación",
+     "seendate": "20270102T024134Z"
     },
     {
      "title": "Javier Milei y sus medidas, EN VIVO: “Estamos recuperando la certeza de que tenemos futuro”, dijo el Presidente",
      "url": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-estamos-recuperando-la-certeza-de-que-tenemos-futuro-dijo-el-nid01012027/",
      "domain": "La Nación",
-     "seendate": "20270101T214500Z"
+     "seendate": "20270102T023244Z"
+    },
+    {
+     "title": "Marian Rojas Estapé, psiquiatra, detalló por qué los vínculos no siempre son blancos o negros",
+     "url": "https://www.lanacion.com.ar/sociedad/marian-rojas-estape-psiquiatra-detallo-por-que-los-vinculos-no-siempre-son-blancos-o-negros-nid01012027/",
+     "domain": "La Nación",
+     "seendate": "20270102T000000Z"
+    },
+    {
+     "title": "Gabriel Rolón y una enseñanza sobre cómo puede condicionar el pasado nuestra manera de vivir",
+     "url": "https://www.lanacion.com.ar/sociedad/gabriel-rolon-y-una-ensenanza-sobre-como-puede-condicionar-el-pasado-nuestra-manera-de-vivir-nid01012027/",
+     "domain": "La Nación",
+     "seendate": "20270102T000000Z"
+    },
+    {
+     "title": "El Gobierno enfrenta chispazos internos por los acuerdos con los gobernadores y activa el operativo contención",
+     "url": "https://www.lanacion.com.ar/politica/el-gobierno-enfrenta-chispazos-internos-por-los-acuerdos-con-los-gobernadores-y-activa-el-operativo-nid01012027/",
+     "domain": "La Nación",
+     "seendate": "20270101T235948Z"
+    },
+    {
+     "title": "¿Te dormís apenas apoyás la cabeza? La explicación de Conrado Estol sobre la falta de sueño",
+     "url": "https://www.lanacion.com.ar/sociedad/te-dormis-apenas-apoyas-la-cabeza-la-explicacion-de-conrado-estol-sobre-la-falta-de-sueno-nid01012027/",
+     "domain": "La Nación",
+     "seendate": "20270101T230000Z"
+    },
+    {
+     "title": "Qué deben hacer los afectados por el ciberataque que bloqueó miles de tarjetas de crédito en la Argentina",
+     "url": "https://www.lanacion.com.ar/economia/que-deben-hacer-los-afectados-por-el-ciberataque-que-bloqueo-miles-de-tarjetas-de-credito-en-la-nid01012027/",
+     "domain": "La Nación",
+     "seendate": "20270101T223448Z"
+    },
+    {
+     "title": "Mar del Plata: cómo es la zona de parques y pendientes en la que, en tres veranos, ya murieron varios turistas",
+     "url": "https://www.lanacion.com.ar/sociedad/mar-del-plata-como-es-la-zona-de-parques-y-pendientes-en-la-que-en-tres-veranos-ya-murieron-varios-nid01012027/",
+     "domain": "La Nación",
+     "seendate": "20270101T222714Z"
+    },
+    {
+     "title": "Con una maniobra en el cierre del año, la AFA buscó debilitar la acusación en una de las causas en su contra",
+     "url": "https://www.lanacion.com.ar/politica/con-una-maniobra-en-el-cierre-del-ano-la-afa-busco-debilitar-la-acusacion-en-una-de-las-causas-en-su-nid01012027/",
+     "domain": "La Nación",
+     "seendate": "20270101T222151Z"
+    },
+    {
+     "title": "En un intento de robo mataron a un oficial de la Policía de la Ciudad delante de su novia en La Matanza",
+     "url": "https://www.lanacion.com.ar/seguridad/en-un-intento-de-robo-mataron-a-un-oficial-de-la-policia-de-la-ciudad-delante-de-su-novia-en-la-nid01012027/",
+     "domain": "La Nación",
+     "seendate": "20270101T222129Z"
     },
     {
      "title": "Quirno y Carlos Bianco se cruzaron en redes por los drones cubanos: “¿Usted lee y comprende?\"",
      "url": "https://www.lanacion.com.ar/politica/quirno-y-carlos-bianco-se-cruzaron-en-redes-por-los-drones-cubanos-usted-lee-y-comprende-nid01012027/",
      "domain": "La Nación",
-     "seendate": "20270101T213911Z"
+     "seendate": "20270101T221959Z"
     },
     {
      "title": "Aumentos en las dietas: los senadores nacionales cobrarán este mes más de $13 millones en bruto",
@@ -2869,26 +2989,20 @@
      "seendate": "20270101T213827Z"
     },
     {
-     "title": "“Enorme potencial”: una cadena de alimentos de Vietnam empezó a comprar mozzarella de una pyme argentina",
-     "url": "https://www.lanacion.com.ar/economia/campo/enorme-potencial-una-cadena-de-alimentos-de-vietnam-empezo-a-comprar-mozzarella-de-una-pyme-nid01012027/",
-     "domain": "La Nación",
-     "seendate": "20270101T211643Z"
-    },
-    {
      "title": "Los bancos esperan ruido político, tensión con el dólar y más ciberataques",
      "url": "https://www.lanacion.com.ar/economia/los-bancos-esperan-ruido-politico-tension-con-el-dolar-y-mas-ciberataques-nid01012027/",
      "domain": "La Nación",
      "seendate": "20270101T210103Z"
     },
     {
-     "title": "Qué nos enseña El Principito sobre el amor propio, los vínculos y las emociones",
-     "url": "https://www.lanacion.com.ar/sociedad/que-nos-ensena-el-principito-sobre-el-amor-propio-los-vinculos-y-las-emociones-nid01012027/",
+     "title": "Los dos hábitos clave que recomienda un especialista para llegar mejor a las vacaciones",
+     "url": "https://www.lanacion.com.ar/sociedad/los-dos-habitos-clave-que-recomienda-un-especialista-para-llegar-mejor-a-las-vacaciones-nid01012027/",
      "domain": "La Nación",
      "seendate": "20270101T210000Z"
     },
     {
-     "title": "Los dos hábitos clave que recomienda un especialista para llegar mejor a las vacaciones",
-     "url": "https://www.lanacion.com.ar/sociedad/los-dos-habitos-clave-que-recomienda-un-especialista-para-llegar-mejor-a-las-vacaciones-nid01012027/",
+     "title": "Qué nos enseña El Principito sobre el amor propio, los vínculos y las emociones",
+     "url": "https://www.lanacion.com.ar/sociedad/que-nos-ensena-el-principito-sobre-el-amor-propio-los-vinculos-y-las-emociones-nid01012027/",
      "domain": "La Nación",
      "seendate": "20270101T210000Z"
     },
@@ -2903,12 +3017,6 @@
      "url": "https://www.lanacion.com.ar/politica/unos-58-conductores-dieron-positivo-de-alcoholemia-durante-los-festejos-de-ano-nuevo-y-les-nid01012027/",
      "domain": "La Nación",
      "seendate": "20270101T205014Z"
-    },
-    {
-     "title": "De la abogacía a buscar agua: el hombre que sigue las señales de una cinta de acero",
-     "url": "https://www.lanacion.com.ar/economia/campo/de-la-abogacia-a-buscar-agua-el-hombre-que-sigue-las-senales-de-una-cinta-de-acero-nid01012027/",
-     "domain": "La Nación",
-     "seendate": "20270101T203149Z"
     },
     {
      "title": "Una menor de 17 años, la primera víctima mortal de la violencia de género en 2027",
@@ -2987,66 +3095,6 @@
      "url": "https://www.lanacion.com.ar/seguridad/que-se-sabe-de-la-muerte-de-un-hombre-en-mar-del-plata-las-ultimas-noticias-de-la-investigacion-nid01012027/",
      "domain": "La Nación",
      "seendate": "20270101T181818Z"
-    },
-    {
-     "title": "Las elecciones, el evento de 2027 para los mercados: por qué preocupa el bolsillo",
-     "url": "https://www.lanacion.com.ar/economia/las-elecciones-el-evento-de-2027-para-los-mercados-por-que-preocupa-el-bolsillo-nid01012027/",
-     "domain": "La Nación",
-     "seendate": "20270101T180522Z"
-    },
-    {
-     "title": "Síndrome del Grinch: por qué algunas personas rechazan las fiestas de fin de año",
-     "url": "https://www.lanacion.com.ar/sociedad/sindrome-del-grinch-por-que-algunas-personas-rechazan-las-fiestas-de-fin-de-ano-nid01012027/",
-     "domain": "La Nación",
-     "seendate": "20270101T170000Z"
-    },
-    {
-     "title": "Efemérides del 1° de enero: ¿qué pasó un día como hoy?",
-     "url": "https://www.lanacion.com.ar/sociedad/efemerides-del-1-de-enero-que-paso-un-dia-como-hoy-nid01012027/",
-     "domain": "La Nación",
-     "seendate": "20270101T164914Z"
-    },
-    {
-     "title": "Qué deben hacer los afectados por el ciberataque que bloqueó miles de tarjetas de crédito en la Argentina",
-     "url": "https://www.lanacion.com.ar/economia/que-deben-hacer-los-afectados-por-el-ciberataque-que-bloqueo-miles-de-tarjetas-de-credito-en-la-nid01012027/",
-     "domain": "La Nación",
-     "seendate": "20270101T164406Z"
-    },
-    {
-     "title": "Condenaron al exjuez que robó 144 monedas de oro, pero no irá a la cárcel",
-     "url": "https://www.lanacion.com.ar/seguridad/condenaron-al-exjuez-que-robo-144-monedas-de-oro-pero-no-ira-a-la-carcel-nid01012027/",
-     "domain": "La Nación",
-     "seendate": "20270101T163516Z"
-    },
-    {
-     "title": "Sin nombrarla, Milei volvió a acusar a Victoria Villarruel de golpista, después del mensaje que ella publicó por Año Nuevo",
-     "url": "https://www.lanacion.com.ar/politica/sin-nombrarla-milei-volvio-a-acusar-a-victoria-villarruel-de-golpista-despues-del-mensaje-que-ella-nid01012027/",
-     "domain": "La Nación",
-     "seendate": "20270101T162945Z"
-    },
-    {
-     "title": "Del cachengue bajo las estrellas a la electrónica: cómo fue la maratón de fiestas que abrió 2027 en Punta del Este",
-     "url": "https://www.lanacion.com.ar/sociedad/del-cachengue-bajo-las-estrellas-a-la-electronica-como-fue-la-maraton-de-fiestas-que-abrio-2027-en-nid01012027/",
-     "domain": "La Nación",
-     "seendate": "20270101T161251Z"
-    },
-    {
-     "title": "Con un cambio en la matriz productiva, 2027 se encamina hacia un nuevo récord de exportaciones",
-     "url": "https://www.lanacion.com.ar/economia/con-un-cambio-en-la-matriz-productiva-2027-se-encamina-hacia-un-nuevo-record-de-exportaciones-nid01012027/",
-     "domain": "La Nación",
-     "seendate": "20270101T160412Z"
-    },
-    {
-     "title": "Pinamar recibió el Año Nuevo con cenas privadas, fiestas y miles de personas en la calle",
-     "url": "https://www.lanacion.com.ar/sociedad/pinamar-recibio-el-ano-nuevo-con-cenas-privadas-fiestas-y-miles-de-personas-en-la-calle-nid01012027/",
-     "domain": "La Nación",
-     "seendate": "20270101T155001Z"
-    },
-    {
-     "title": "Nuevo aumento de transporte público en el AMBA de enero 2027: cuánto sale viajar en colectivo y subte desde hoy",
-     "url": "https://www.lanacion.com.ar/sociedad/nuevo-aumento-de-transporte-publico-en-el-amba-de-enero-2027-cuanto-sale-viajar-en-colectivo-y-subte-nid01012027/",
-     "domain": "La Nación",
-     "seendate": "20270101T152515Z"
     }
    ]
   },
@@ -3411,6 +3459,18 @@
   "PRY": {
    "articles": [
     {
+     "title": "Accidente fatal en Ñemby: motociclista fallece al impactar contra un auto",
+     "url": "https://www.abc.com.py/nacionales/2027/01/01/accidente-fatal-en-nemby-motociclista-y-vehiculo-liviano-chocaron-entre-si/",
+     "domain": "ABC Color",
+     "seendate": "20270102T022431Z"
+    },
+    {
+     "title": "Pobladores de Zanjita se sienten “el pueblo más olvidado de la nación” ante abandono del gobierno",
+     "url": "https://www.abc.com.py/nacionales/2027/01/01/pobladores-de-zanjita-se-sienten-el-pueblo-mas-olvidado-de-la-nacion-ante-abandono-del-gobierno/",
+     "domain": "ABC Color",
+     "seendate": "20270102T015042Z"
+    },
+    {
      "title": "Video: pobladores de Alberdi, en pie de guerra contra orden de evacuar con niños",
      "url": "https://www.abc.com.py/nacionales/2027/01/01/video-pobladores-de-alberdi-en-pie-de-guerra-contra-orden-de-evacuar-con-ninos/",
      "domain": "ABC Color",
@@ -3433,18 +3493,6 @@
      "url": "https://www.abc.com.py/nacionales/2027/01/01/paraguay-alcanza-record-historico-de-pasajeros-aereos-con-mas-de-14-millones-de-viajeros-en-2026/",
      "domain": "ABC Color",
      "seendate": "20270101T181415Z"
-    },
-    {
-     "title": "Violencia y acoso laboral: rigen nuevos protocolos obligatorios del MTESS para empresas desde 2027",
-     "url": "https://www.abc.com.py/nacionales/2027/01/01/violencia-y-acoso-laboral-rigen-nuevos-protocolos-obligatorios-del-mtess-para-empresas-desde-2027/",
-     "domain": "ABC Color",
-     "seendate": "20270101T162543Z"
-    },
-    {
-     "title": "Salud reporta primeros nacimientos del 2027: una bebé llegó a los 38 segundos de iniciar el año",
-     "url": "https://www.abc.com.py/nacionales/2027/01/01/salud-reporta-primeros-nacimientos-del-2027-una-bebe-llego-a-los-38-segundos-de-iniciar-el-ano/",
-     "domain": "ABC Color",
-     "seendate": "20270101T161234Z"
     },
     {
      "title": "Incendio en Mercado 4 de Asunción expone urgencia de retomar controles con ANDE",
